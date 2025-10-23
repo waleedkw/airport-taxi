@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<!-- saved from url=(0299)file:///C:/Users/ALSALEH-DELL/OneDrive/Desktop/%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9%20%D9%84%D8%A3%D8%AC%D8%B1%D8%A9%20%D9%85%D8%B7%D8%A7%D8%B1%20%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%20%D8%A7%D9%84%D8%A7%D8%B5%D8%AF%D8%A7%D8%B1%201.7.261.html -->
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title> تعرفة أجرة مطار الكويت الدولي</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 64 64&quot;%3E%3Crect width=&quot;64&quot; height=&quot;64&quot; rx=&quot;12&quot; fill=&quot;%2316a34a&quot;/%3E%3Cpath d=&quot;M10 40 H54&quot; stroke=&quot;white&quot; stroke-width=&quot;6&quot; stroke-linecap=&quot;round&quot;/%3E%3Cpath d=&quot;M24 28 L36 32 L24 36 Z&quot; fill=&quot;white&quot;/%3E%3C/svg%3E">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="تعرفة المطار">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#0f172a">
+  <style>
+    :root { --bg:#0f172a; --card:#111827; --muted:#94a3b8; --text:#e5e7eb; --accent:#22c55e; --danger:#ef4444; --border:#1f2937; }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Calibri, 'Noto Kufi Arabic', system-ui, sans-serif;background:var(--bg);color:var(--text)}
+    .container{max-width:1100px;margin:auto;padding:24px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    h1{font-size:clamp(20px,4vw,28px);margin:0 0 14px;text-align:center}
+    .brand{display:flex;align-items:center;gap:10px;justify-content:center}
+    .logo svg{width:28px;height:28px;display:block}
+    .row{display:flex;gap:8px;flex-wrap:wrap}
+    .row>*{flex:1 1 220px}
+    input,button,select{height:30px;border-radius:10px;border:1px solid var(--border);background:#0b1220;color:var(--text);padding:0 10px;font-size:14px;-webkit-appearance:none;-moz-appearance:none;appearance:none}
+    @media (max-width: 380px){ input,button,select{height:28px;font-size:13px} }
+    html,body{-webkit-text-size-adjust:100%}
+    *{-webkit-tap-highlight-color: transparent}
+    button{touch-action: manipulation}
+    select,input{user-select:auto}
+    input:focus,button:focus,select:focus{outline:2px solid var(--accent);outline-offset:2px}
+    button{cursor:pointer;border:1px solid #1d3b2b}
+    .primary{background:linear-gradient(180deg,#16a34a,#15803d)}
+    .ghost{background:#0b1220}
+    .danger{background:linear-gradient(180deg,#ef4444,#b91c1c);border-color:#7f1d1d}
+    .result{margin-top:14px;padding:14px;border-radius:12px;border:1px dashed var(--border);background:#0b1220}
+    .result strong{font-size:18px}
+    .small{font-size:12px;color:var(--muted)}
+    details{margin-top:14px}
+    summary{cursor:pointer;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:#0b1220}
+    table{width:100%;border-collapse:collapse;margin-top:12px;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+    thead th{background:#0b1220;color:var(--muted);font-weight:600;padding:10px;border-bottom:1px solid var(--border);text-align:start}
+    tbody td{padding:10px;border-bottom:1px solid var(--border)}
+    tbody tr:hover{background:#0c1426}
+    .actions{display:flex;gap:6px}
+    .inline{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .hint{margin-top:6px}
+    footer{margin-top:24px;text-align:center;font-size:13px;color:var(--muted)}
+    .grid {display:grid; grid-template-columns: 1fr; gap:18px}
+    @media (min-width: 1050px){ .grid{ grid-template-columns: 1fr 1fr; } }
+    .cards{display:grid; grid-template-columns: repeat(2,1fr); gap:10px}
+    @media (min-width: 700px){ .cards{ grid-template-columns: repeat(3,1fr); } }
+    .cardStat{background:#0b1220;border:1px solid var(--border);border-radius:12px;padding:12px}
+  
+.hl-area{ color:#fde047; font-weight:700; } /* yellow */
+.hl-price{ color:#f472b6; font-weight:700; font-size:1.15em; } /* pink */
+
+
+/* Colored labels for stats */
+.lbl-trips{ color:#60a5fa; font-weight:600; }   /* رحلات */
+.lbl-gross{ color:#f59e0b; font-weight:600; }   /* إجمالي */
+.lbl-net{   color:#10b981; font-weight:600; }   /* صافي */
+
+
+.baqi-pos{ color:#22c55e; } /* green-500 */
+.baqi-neg{ color:#ef4444; } /* red-500 */
+
+
+.net-pos{color:#22c55e}
+
+.net-neg{color:#ef4444}
+
+.net-match{color:#3b82f6}
+
+/* version-bar */
+.version-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;
+  background:rgba(240,240,240,0.95);color:#444;text-align:center;
+  font:13px 'Segoe UI', Tahoma, Arial, sans-serif;padding:4px 0;
+  box-shadow:0 -1px 3px rgba(0,0,0,0.1)}
+@media (max-width:480px){ .version-bar{font-size:12px} }
+body{padding-bottom:42px;}
+
+.statBaqiCard{background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 10px;}
+
+/* smart-footer */
+@keyframes pulseSoft { 0%{opacity:.8} 50%{opacity:1} 100%{opacity:.8} }
+.smart-footer{position:fixed;left:0;right:0;bottom:0;z-index:9999;
+  background:rgba(240,240,240,0.95);color:#444;text-align:center;
+  font:13px 'Segoe UI', Tahoma, Arial, sans-serif;padding:6px 8px;
+  box-shadow:0 -1px 3px rgba(0,0,0,0.1)}
+.smart-footer .blink{display:inline-block; animation:pulseSoft 10s ease-in-out infinite; margin-inline-end:4px}
+@media (max-width:480px){ .smart-footer{font-size:12px;padding:6px 6px} }
+body{padding-bottom:48px;}
+</style>
+<style>
+/* Airport Taxi Price - Mobile (for base v1.7.26)
+   - Dark theme friendly (keeps your original colors)
+   - Auto-apply on phone widths (<= 480px)
+   - No JS changes
+*/
+@media (max-width: 480px) {
+  html, body { overscroll-behavior: contain; }
+  body { font-size: 14px; line-height: 1.45; -webkit-text-size-adjust: 100%; margin: 0; }
+  * { -webkit-tap-highlight-color: rgba(0,0,0,0); box-sizing: border-box; }
+
+  /* حاويات عامة */
+  .container, .wrap, .card, .panel, .box {
+    max-width: 100% !important;
+    padding: 10px !important;
+    margin: 0 !important;
+  }
+
+  /* عناوين مضغوطة */
+  h1 { font-size: 18px; margin: 8px 0; }
+  h2 { font-size: 16px; margin: 6px 0; }
+  h3 { font-size: 15px; margin: 6px 0; }
+
+  /* إدخالات وأزرار */
+  input, select, textarea, button {
+    font-size: 14px !important;
+    padding: 8px 10px !important;
+    border-radius: 8px !important;
+  }
+  .btn, .button, .btn-primary, .btn-success, .btn-save, .btn-register {
+    min-height: 38px;
+    padding: 8px 10px !important;
+  }
+
+  /* شريط البحث والمرشحات */
+  .search-bar, .search, .controls, .filters {
+    display: grid; grid-template-columns: 1fr; gap: 8px;
+  }
+  .search-bar input[type="text"], .search input[type="text"] {
+    width: 100% !important;
+  }
+
+  /* مجموعات الأزرار تتكدّس */
+  .actions, .inline, .btn-group {
+    display: flex; flex-wrap: wrap; gap: 8px;
+  }
+  .actions > *, .inline > *, .btn-group > * {
+    flex: 1 1 calc(50% - 8px);
+    min-width: 140px;
+  }
+
+  /* بطاقات/نماذج */
+  .result-item, .form, .trip-card, .area-card {
+    padding: 10px !important; border-radius: 10px;
+  }
+
+  /* الجدول: تمرير أفقي لطيف */
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 6px 6px; white-space: nowrap; }
+  thead th { position: sticky; top: 0; z-index: 2; background: inherit; }
+
+  /* (اختياري) إخفِ أعمدة أقل أهمية على الهاتف
+     عدِّل nth-child حسب ترتيبك؛ المثال أدناه يفترض: 3=عمولة، 4=الباقي
+  */
+  thead th:nth-child(3),
+  thead th:nth-child(4),
+  tbody td:nth-child(3),
+  tbody td:nth-child(4) { display: none; }
+
+  /* الإحصائيات شبكتان */
+  .stats, .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .stat, .card { padding: 10px; border-radius: 10px; }
+
+  /* أزرار رئيسية بعرض كامل */
+  .btn-primary, .btn-success, .btn-save, .btn-register {
+    width: 100%;
+  }
+
+  /* تباعدات صغيرة */
+  .sp-xxs { margin: 4px 0; } .sp-xs { margin: 6px 0; } .sp-s { margin: 8px 0; }
+}
+
+/* ضبط أدق لعرض iPhone Pro/Pro Max (430–460px) */
+@media (min-width: 430px) and (max-width: 460px) {
+  body { font-size: 14.5px; }
+  h1 { font-size: 19px; }
+  .actions > *, .inline > *, .btn-group > * { min-width: 150px; }
+  th, td { padding: 7px 7px; }
+}
+
+/* في الوضع الأفقي: أظهر كل الأعمدة إن رغبت */
+@media (orientation: landscape) and (max-width: 900px) {
+  thead th, tbody td { display: table-cell !important; }
+}
+</style>
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<body>
+  <div class="container">
+    <div class="card">
+      <h1><span class="brand"><span class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#16a34a"></rect><path d="M10 40 H54" stroke="white" stroke-width="6" stroke-linecap="round"></path><path d="M24 28 L36 32 L24 36 Z" fill="white"></path></svg></span><span>تعرفة أجرة مطار الكويت</span></span></h1>
+      <p class="lead" style="text-align:center">بحث ذكي + إدارة الأسعار + تسجيل الرحلات اليومية + إحصائيات أسبوعية/شهرية + طرق دفع وعمولات.</p>
+
+      <div class="grid">
+        <div>
+          <div class="row" role="search">
+            <input id="q" type="search" inputmode="text" enterkeyhint="search" placeholder="اكتب اسم المنطقة… (مثال: صباح، عبدالله)" autocomplete="off" autocorrect="off" spellcheck="false">
+            <button id="btnSearch" class="primary">ابحث</button>
+            <button id="btnClear" class="ghost">مسح</button>
+          </div>
+          <div id="res" class="result" aria-live="polite"></div>
+
+          <div class="inline">
+            <input id="areaInput" placeholder="اسم المنطقة">
+            <input id="priceInput" type="number" step="0.001" placeholder="السعر (مثال 7.000)">
+            <button id="btnSave" class="primary">حفظ / تحديث</button>
+            <button id="btnDelete" class="danger" title="حذف المنطقة الحالية">حذف</button>
+          </div>
+          <div class="hint small">اكتب اسم المنطقة والسعر ثم اضغط «حفظ / تحديث». إذا كانت المنطقة موجودة سيتم تحديث سعرها، وإن لم تكن ستتم إضافتها.</div>
+
+          <details>
+            <summary>إدارة البيانات (عرض الكل، استيراد/تصدير)</summary>
+            <div class="inline">
+              <input id="csv" type="file" accept=".csv,text/csv">
+              <button id="btnExport" class="ghost">تصدير CSV</button>
+              <button id="btnReset" class="danger">إرجاع البيانات الافتراضية</button>
+            </div>
+            <table aria-label="جدول المناطق والأسعار">
+              <thead>
+                <tr>
+                  <th>المنطقة</th>
+                  <th>السعر</th>
+                  <th>إجراءات</th>
+                </tr>
+              </thead>
+              <tbody id="tbody"><tr><td>ابو الحصانية</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="0">تعديل</button><button class="danger" data-del="0">حذف</button></td></tr><tr><td>ابوحليفة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="1">تعديل</button><button class="danger" data-del="1">حذف</button></td></tr><tr><td>ابوفطيرة</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="2">تعديل</button><button class="danger" data-del="2">حذف</button></td></tr><tr><td>اشبيلية</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="3">تعديل</button><button class="danger" data-del="3">حذف</button></td></tr><tr><td>الاحمدي</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="4">تعديل</button><button class="danger" data-del="4">حذف</button></td></tr><tr><td>الاندلس</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="5">تعديل</button><button class="danger" data-del="5">حذف</button></td></tr><tr><td>الجابرية</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="6">تعديل</button><button class="danger" data-del="6">حذف</button></td></tr><tr><td>الجهراء</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="7">تعديل</button><button class="danger" data-del="7">حذف</button></td></tr><tr><td>الخالدية</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="8">تعديل</button><button class="danger" data-del="8">حذف</button></td></tr><tr><td>الخيران السكنية</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="9">تعديل</button><button class="danger" data-del="9">حذف</button></td></tr><tr><td>الدسمة</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="10">تعديل</button><button class="danger" data-del="10">حذف</button></td></tr><tr><td>الدعية</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="11">تعديل</button><button class="danger" data-del="11">حذف</button></td></tr><tr><td>الدوحة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="12">تعديل</button><button class="danger" data-del="12">حذف</button></td></tr><tr><td>الرابية</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="13">تعديل</button><button class="danger" data-del="13">حذف</button></td></tr><tr><td>الرحاب</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="14">تعديل</button><button class="danger" data-del="14">حذف</button></td></tr><tr><td>الرقة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="15">تعديل</button><button class="danger" data-del="15">حذف</button></td></tr><tr><td>الرميثية</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="16">تعديل</button><button class="danger" data-del="16">حذف</button></td></tr><tr><td>الروضة</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="17">تعديل</button><button class="danger" data-del="17">حذف</button></td></tr><tr><td>الزهراء</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="18">تعديل</button><button class="danger" data-del="18">حذف</button></td></tr><tr><td>السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="19">تعديل</button><button class="danger" data-del="19">حذف</button></td></tr><tr><td>السرة</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="20">تعديل</button><button class="danger" data-del="20">حذف</button></td></tr><tr><td>السلام</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="21">تعديل</button><button class="danger" data-del="21">حذف</button></td></tr><tr><td>الشامية</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="22">تعديل</button><button class="danger" data-del="22">حذف</button></td></tr><tr><td>الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="23">تعديل</button><button class="danger" data-del="23">حذف</button></td></tr><tr><td>الشعب</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="24">تعديل</button><button class="danger" data-del="24">حذف</button></td></tr><tr><td>الشهداء</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="25">تعديل</button><button class="danger" data-del="25">حذف</button></td></tr><tr><td>الشويخ السكنية</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="26">تعديل</button><button class="danger" data-del="26">حذف</button></td></tr><tr><td>الصالحية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="27">تعديل</button><button class="danger" data-del="27">حذف</button></td></tr><tr><td>الصباحية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="28">تعديل</button><button class="danger" data-del="28">حذف</button></td></tr><tr><td>الصديق</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="29">تعديل</button><button class="danger" data-del="29">حذف</button></td></tr><tr><td>الصليبية</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="30">تعديل</button><button class="danger" data-del="30">حذف</button></td></tr><tr><td>الصليبيخات</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="31">تعديل</button><button class="danger" data-del="31">حذف</button></td></tr><tr><td>الصوابر</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="32">تعديل</button><button class="danger" data-del="32">حذف</button></td></tr><tr><td>الظهر</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="33">تعديل</button><button class="danger" data-del="33">حذف</button></td></tr><tr><td>العارضية</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="34">تعديل</button><button class="danger" data-del="34">حذف</button></td></tr><tr><td>العدان</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="35">تعديل</button><button class="danger" data-del="35">حذف</button></td></tr><tr><td>العديلية</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="36">تعديل</button><button class="danger" data-del="36">حذف</button></td></tr><tr><td>العقيلة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="37">تعديل</button><button class="danger" data-del="37">حذف</button></td></tr><tr><td>العميرية</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="38">تعديل</button><button class="danger" data-del="38">حذف</button></td></tr><tr><td>العيون</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="39">تعديل</button><button class="danger" data-del="39">حذف</button></td></tr><tr><td>الفحيحيل</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="40">تعديل</button><button class="danger" data-del="40">حذف</button></td></tr><tr><td>الفردوس</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="41">تعديل</button><button class="danger" data-del="41">حذف</button></td></tr><tr><td>الفنطاس</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="42">تعديل</button><button class="danger" data-del="42">حذف</button></td></tr><tr><td>الفنيطيس</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="43">تعديل</button><button class="danger" data-del="43">حذف</button></td></tr><tr><td>الفيحاء</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="44">تعديل</button><button class="danger" data-del="44">حذف</button></td></tr><tr><td>القادسية</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="45">تعديل</button><button class="danger" data-del="45">حذف</button></td></tr><tr><td>القرين</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="46">تعديل</button><button class="danger" data-del="46">حذف</button></td></tr><tr><td>القصر</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="47">تعديل</button><button class="danger" data-del="47">حذف</button></td></tr><tr><td>القصور</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="48">تعديل</button><button class="danger" data-del="48">حذف</button></td></tr><tr><td>القيروان</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="49">تعديل</button><button class="danger" data-del="49">حذف</button></td></tr><tr><td>المباركية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="50">تعديل</button><button class="danger" data-del="50">حذف</button></td></tr><tr><td>المرقاب</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="51">تعديل</button><button class="danger" data-del="51">حذف</button></td></tr><tr><td>المسايل</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="52">تعديل</button><button class="danger" data-del="52">حذف</button></td></tr><tr><td>المسيلة</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="53">تعديل</button><button class="danger" data-del="53">حذف</button></td></tr><tr><td>المنصورية</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="54">تعديل</button><button class="danger" data-del="54">حذف</button></td></tr><tr><td>المنقف</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="55">تعديل</button><button class="danger" data-del="55">حذف</button></td></tr><tr><td>المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="56">تعديل</button><button class="danger" data-del="56">حذف</button></td></tr><tr><td>النزهة</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="57">تعديل</button><button class="danger" data-del="57">حذف</button></td></tr><tr><td>النسيم</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="58">تعديل</button><button class="danger" data-del="58">حذف</button></td></tr><tr><td>النعيم</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="59">تعديل</button><button class="danger" data-del="59">حذف</button></td></tr><tr><td>النقرة</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="60">تعديل</button><button class="danger" data-del="60">حذف</button></td></tr><tr><td>النهضة</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="61">تعديل</button><button class="danger" data-del="61">حذف</button></td></tr><tr><td>الواحة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="62">تعديل</button><button class="danger" data-del="62">حذف</button></td></tr><tr><td>الوفرة السكنية</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="63">تعديل</button><button class="danger" data-del="63">حذف</button></td></tr><tr><td>اليرموك</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="64">تعديل</button><button class="danger" data-del="64">حذف</button></td></tr><tr><td>ام الهيمان</td><td>10.000 د.ك</td><td class="actions"><button class="ghost" data-edit="65">تعديل</button><button class="danger" data-del="65">حذف</button></td></tr><tr><td>بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="66">تعديل</button><button class="danger" data-del="66">حذف</button></td></tr><tr><td>بيان</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="67">تعديل</button><button class="danger" data-del="67">حذف</button></td></tr><tr><td>تيماء</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="68">تعديل</button><button class="danger" data-del="68">حذف</button></td></tr><tr><td>جابر الاحمد</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="69">تعديل</button><button class="danger" data-del="69">حذف</button></td></tr><tr><td>جابر العلي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="70">تعديل</button><button class="danger" data-del="70">حذف</button></td></tr><tr><td>المطلاع السكنية</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="71">تعديل</button><button class="danger" data-del="71">حذف</button></td></tr><tr><td>جنوب عبدالله المبارك</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="72">تعديل</button><button class="danger" data-del="72">حذف</button></td></tr><tr><td>حطين</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="73">تعديل</button><button class="danger" data-del="73">حذف</button></td></tr><tr><td>حولي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="74">تعديل</button><button class="danger" data-del="74">حذف</button></td></tr><tr><td>خيطان</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="75">تعديل</button><button class="danger" data-del="75">حذف</button></td></tr><tr><td>دسمان</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="76">تعديل</button><button class="danger" data-del="76">حذف</button></td></tr><tr><td>سلوى</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="77">تعديل</button><button class="danger" data-del="77">حذف</button></td></tr><tr><td>شمال غرب الصليبخات</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="78">تعديل</button><button class="danger" data-del="78">حذف</button></td></tr><tr><td>صباح الاحمد السكني</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="79">تعديل</button><button class="danger" data-del="79">حذف</button></td></tr><tr><td>صباح السالم</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="80">تعديل</button><button class="danger" data-del="80">حذف</button></td></tr><tr><td>صباح الناصر</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="81">تعديل</button><button class="danger" data-del="81">حذف</button></td></tr><tr><td>عبدالله السالم</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="82">تعديل</button><button class="danger" data-del="82">حذف</button></td></tr><tr><td>عبدالله المبارك</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="83">تعديل</button><button class="danger" data-del="83">حذف</button></td></tr><tr><td>علي صباح السالم</td><td>10.000 د.ك</td><td class="actions"><button class="ghost" data-edit="84">تعديل</button><button class="danger" data-del="84">حذف</button></td></tr><tr><td>غرب عبدالله المبارك</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="85">تعديل</button><button class="danger" data-del="85">حذف</button></td></tr><tr><td>غرناطة</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="86">تعديل</button><button class="danger" data-del="86">حذف</button></td></tr><tr><td>فهد الاحمد</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="87">تعديل</button><button class="danger" data-del="87">حذف</button></td></tr><tr><td>قرطبة</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="88">تعديل</button><button class="danger" data-del="88">حذف</button></td></tr><tr><td>كيفان</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="89">تعديل</button><button class="danger" data-del="89">حذف</button></td></tr><tr><td>مبارك العبدالله</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="90">تعديل</button><button class="danger" data-del="90">حذف</button></td></tr><tr><td>مبارك الكبير</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="91">تعديل</button><button class="danger" data-del="91">حذف</button></td></tr><tr><td>مدينة سعد العبدالله</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="92">تعديل</button><button class="danger" data-del="92">حذف</button></td></tr><tr><td>مشرف</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="93">تعديل</button><button class="danger" data-del="93">حذف</button></td></tr><tr><td>هدية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="94">تعديل</button><button class="danger" data-del="94">حذف</button></td></tr><tr><td>غرب مشرف</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="95">تعديل</button><button class="danger" data-del="95">حذف</button></td></tr><tr><td>شاليهات الجليعة</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="96">تعديل</button><button class="danger" data-del="96">حذف</button></td></tr><tr><td>شاليهات الضباعية</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="97">تعديل</button><button class="danger" data-del="97">حذف</button></td></tr><tr><td>شاليهات بنيدر</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="98">تعديل</button><button class="danger" data-del="98">حذف</button></td></tr><tr><td>صباح الاحمد البحرية</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="99">تعديل</button><button class="danger" data-del="99">حذف</button></td></tr><tr><td>فندق ابيس - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="100">تعديل</button><button class="danger" data-del="100">حذف</button></td></tr><tr><td>فندق ابيس - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="101">تعديل</button><button class="danger" data-del="101">حذف</button></td></tr><tr><td>فندق اتلانتس - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="102">تعديل</button><button class="danger" data-del="102">حذف</button></td></tr><tr><td>فندق ادامز - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="103">تعديل</button><button class="danger" data-del="103">حذف</button></td></tr><tr><td>فندق ارنزا تاور  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="104">تعديل</button><button class="danger" data-del="104">حذف</button></td></tr><tr><td>فندق الإليزية - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="105">تعديل</button><button class="danger" data-del="105">حذف</button></td></tr><tr><td>فندق البرج الأحمر  - ابو حليفة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="106">تعديل</button><button class="danger" data-del="106">حذف</button></td></tr><tr><td>فندق البستكي انترناشيونال - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="107">تعديل</button><button class="danger" data-del="107">حذف</button></td></tr><tr><td>فندق البيت الثاني - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="108">تعديل</button><button class="danger" data-del="108">حذف</button></td></tr><tr><td>فندق الحمراء - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="109">تعديل</button><button class="danger" data-del="109">حذف</button></td></tr><tr><td>فندق الخليج - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="110">تعديل</button><button class="danger" data-del="110">حذف</button></td></tr><tr><td>فندق الرقعي تاور - الرقعي</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="111">تعديل</button><button class="danger" data-del="111">حذف</button></td></tr><tr><td>فندق الريتز  - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="112">تعديل</button><button class="danger" data-del="112">حذف</button></td></tr><tr><td>فندق الريجينسي - البدع</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="113">تعديل</button><button class="danger" data-del="113">حذف</button></td></tr><tr><td>فندق الساحل - البدع</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="114">تعديل</button><button class="danger" data-del="114">حذف</button></td></tr><tr><td>فندق الكورنيش - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="115">تعديل</button><button class="danger" data-del="115">حذف</button></td></tr><tr><td>فندق المنتصرين  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="116">تعديل</button><button class="danger" data-del="116">حذف</button></td></tr><tr><td>فندق الواحة - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="117">تعديل</button><button class="danger" data-del="117">حذف</button></td></tr><tr><td>فندق امبريال - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="118">تعديل</button><button class="danger" data-del="118">حذف</button></td></tr><tr><td>فندق امبريال ريزيدنس  - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="119">تعديل</button><button class="danger" data-del="119">حذف</button></td></tr><tr><td>فندق ان اند جو بلازا - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="120">تعديل</button><button class="danger" data-del="120">حذف</button></td></tr><tr><td>فندق اوتاد السكني - المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="121">تعديل</button><button class="danger" data-del="121">حذف</button></td></tr><tr><td>فندق بالمز بيتش - البدع</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="122">تعديل</button><button class="danger" data-del="122">حذف</button></td></tr><tr><td>فندق بانوراما - القبلة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="123">تعديل</button><button class="danger" data-del="123">حذف</button></td></tr><tr><td>فندق براداي سيتي سويت  - دسمان</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="124">تعديل</button><button class="danger" data-del="124">حذف</button></td></tr><tr><td>فندق برافو رويال - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="125">تعديل</button><button class="danger" data-del="125">حذف</button></td></tr><tr><td>فندق برج ليفلز  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="126">تعديل</button><button class="danger" data-del="126">حذف</button></td></tr><tr><td>فندق بست وسترن - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="127">تعديل</button><button class="danger" data-del="127">حذف</button></td></tr><tr><td>فندق بست وسترن - المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="128">تعديل</button><button class="danger" data-del="128">حذف</button></td></tr><tr><td>فندق بلازا اثينيه الكويت - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="129">تعديل</button><button class="danger" data-del="129">حذف</button></td></tr><tr><td>فندق بلازيو - حولي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="130">تعديل</button><button class="danger" data-del="130">حذف</button></td></tr><tr><td>فندق بلو ويفز - ابو حليفة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="131">تعديل</button><button class="danger" data-del="131">حذف</button></td></tr><tr><td>فندق بودل  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="132">تعديل</button><button class="danger" data-del="132">حذف</button></td></tr><tr><td>فندق بودل  - الفحيحيل</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="133">تعديل</button><button class="danger" data-del="133">حذف</button></td></tr><tr><td>فندق بيست ويسترن بلس - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="134">تعديل</button><button class="danger" data-del="134">حذف</button></td></tr><tr><td>فندق تاج سويت  - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="135">تعديل</button><button class="danger" data-del="135">حذف</button></td></tr><tr><td>فندق تايمز سكوير ريزيدنت - حولي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="136">تعديل</button><button class="danger" data-del="136">حذف</button></td></tr><tr><td>فندق تراس  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="137">تعديل</button><button class="danger" data-del="137">حذف</button></td></tr><tr><td>فندق تراس  - الفنطاس</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="138">تعديل</button><button class="danger" data-del="138">حذف</button></td></tr><tr><td>فندق تراس  - المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="139">تعديل</button><button class="danger" data-del="139">حذف</button></td></tr><tr><td>فندق تراس  - حولي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="140">تعديل</button><button class="danger" data-del="140">حذف</button></td></tr><tr><td>فندق جراند الكويت - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="141">تعديل</button><button class="danger" data-del="141">حذف</button></td></tr><tr><td>فندق جراند جلف - المنقف</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="142">تعديل</button><button class="danger" data-del="142">حذف</button></td></tr><tr><td>فندق جراند حياة الكويت - الزهراء </td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="143">تعديل</button><button class="danger" data-del="143">حذف</button></td></tr><tr><td>فندق جراند حياة الكويت  - صباح السالم</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="144">تعديل</button><button class="danger" data-del="144">حذف</button></td></tr><tr><td>فندق جراند داليا - صباح السالم</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="145">تعديل</button><button class="danger" data-del="145">حذف</button></td></tr><tr><td>فندق جراند ماجستيك - المرقاب</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="146">تعديل</button><button class="danger" data-del="146">حذف</button></td></tr><tr><td>فندق جلف كازا - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="147">تعديل</button><button class="danger" data-del="147">حذف</button></td></tr><tr><td>فندق جمايكا ان  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="148">تعديل</button><button class="danger" data-del="148">حذف</button></td></tr><tr><td>فندق جي دبليو ماريوت الكويت - القبلة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="149">تعديل</button><button class="danger" data-del="149">حذف</button></td></tr><tr><td>فندق حصه هاوس  - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="150">تعديل</button><button class="danger" data-del="150">حذف</button></td></tr><tr><td>فندق حياة ريجنسي الكوت - الفحيحيل</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="151">تعديل</button><button class="danger" data-del="151">حذف</button></td></tr><tr><td>فندق دريم ان  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="152">تعديل</button><button class="danger" data-del="152">حذف</button></td></tr><tr><td>فندق دريم هاوس سويتس  - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="153">تعديل</button><button class="danger" data-del="153">حذف</button></td></tr><tr><td>فندق دسمان  - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="154">تعديل</button><button class="danger" data-del="154">حذف</button></td></tr><tr><td>فندق دلال سيتي - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="155">تعديل</button><button class="danger" data-del="155">حذف</button></td></tr><tr><td>فندق دلتا  - صباح السالم</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="156">تعديل</button><button class="danger" data-del="156">حذف</button></td></tr><tr><td>فندق دولفين كونتيننتال - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="157">تعديل</button><button class="danger" data-del="157">حذف</button></td></tr><tr><td>فندق ديفونا - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="158">تعديل</button><button class="danger" data-del="158">حذف</button></td></tr><tr><td>فندق ذا كود ريزيدنس - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="159">تعديل</button><button class="danger" data-del="159">حذف</button></td></tr><tr><td>فندق ذا هاوس - الخيران</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="160">تعديل</button><button class="danger" data-del="160">حذف</button></td></tr><tr><td>فندق ذافنيوا رزدنت - المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="161">تعديل</button><button class="danger" data-del="161">حذف</button></td></tr><tr><td>فندق ذي ريستر بالاس - المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="162">تعديل</button><button class="danger" data-del="162">حذف</button></td></tr><tr><td>فندق راديسون بلو - البدع</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="163">تعديل</button><button class="danger" data-del="163">حذف</button></td></tr><tr><td>فندق رفاد بالاس - ابو الحصاني</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="164">تعديل</button><button class="danger" data-del="164">حذف</button></td></tr><tr><td>فندق رمادا الكويت - الرقعي</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="165">تعديل</button><button class="danger" data-del="165">حذف</button></td></tr><tr><td>فندق رمادا انكور - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="166">تعديل</button><button class="danger" data-del="166">حذف</button></td></tr><tr><td>فندق رويال إن  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="167">تعديل</button><button class="danger" data-del="167">حذف</button></td></tr><tr><td>فندق رويال ريزيدنس  - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="168">تعديل</button><button class="danger" data-del="168">حذف</button></td></tr><tr><td>فندق رويال سويت - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="169">تعديل</button><button class="danger" data-del="169">حذف</button></td></tr><tr><td>فندق رويال كازا  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="170">تعديل</button><button class="danger" data-del="170">حذف</button></td></tr><tr><td>فندق رؤوم ان  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="171">تعديل</button><button class="danger" data-del="171">حذف</button></td></tr><tr><td>فندق ريزيدنس إن ماريوت - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="172">تعديل</button><button class="danger" data-del="172">حذف</button></td></tr><tr><td>فندق ساره بلازا  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="173">تعديل</button><button class="danger" data-del="173">حذف</button></td></tr><tr><td>فندق سبايس بوتيك - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="174">تعديل</button><button class="danger" data-del="174">حذف</button></td></tr><tr><td>فندق سراي  - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="175">تعديل</button><button class="danger" data-del="175">حذف</button></td></tr><tr><td>فندق سراي برايم - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="176">تعديل</button><button class="danger" data-del="176">حذف</button></td></tr><tr><td>فندق سفاري هاوس سويت  - المرقاب</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="177">تعديل</button><button class="danger" data-del="177">حذف</button></td></tr><tr><td>فندق سفير - الفنطاس</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="178">تعديل</button><button class="danger" data-del="178">حذف</button></td></tr><tr><td>فندق سفير المطار - مطار الكويت الدولي</td><td>4.000 د.ك</td><td class="actions"><button class="ghost" data-edit="179">تعديل</button><button class="danger" data-del="179">حذف</button></td></tr><tr><td>فندق سفير انترناشيونال - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="180">تعديل</button><button class="danger" data-del="180">حذف</button></td></tr><tr><td>فندق سفير مارينا - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="181">تعديل</button><button class="danger" data-del="181">حذف</button></td></tr><tr><td>فندق سفير وريزيدنس - الفنطاس</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="182">تعديل</button><button class="danger" data-del="182">حذف</button></td></tr><tr><td>فندق سويت هوم - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="183">تعديل</button><button class="danger" data-del="183">حذف</button></td></tr><tr><td>فندق سويت هوم  - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="184">تعديل</button><button class="danger" data-del="184">حذف</button></td></tr><tr><td>فندق سويس بل بلازا - الصالحية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="185">تعديل</button><button class="danger" data-del="185">حذف</button></td></tr><tr><td>فندق سويس بلبوتيك - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="186">تعديل</button><button class="danger" data-del="186">حذف</button></td></tr><tr><td>فندق سويس بلين - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="187">تعديل</button><button class="danger" data-del="187">حذف</button></td></tr><tr><td>فندق سيتي تاور - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="188">تعديل</button><button class="danger" data-del="188">حذف</button></td></tr><tr><td>فندق سيتي فيو - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="189">تعديل</button><button class="danger" data-del="189">حذف</button></td></tr><tr><td>فندق سيمفوني ستايل - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="190">تعديل</button><button class="danger" data-del="190">حذف</button></td></tr><tr><td>فندق شاطئ الكوت - المنقف</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="191">تعديل</button><button class="danger" data-del="191">حذف</button></td></tr><tr><td>فندق شيراتون الكويت - القبلة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="192">تعديل</button><button class="danger" data-del="192">حذف</button></td></tr><tr><td>فندق غاني بالاس - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="193">تعديل</button><button class="danger" data-del="193">حذف</button></td></tr><tr><td>فندق غنى بالاس  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="194">تعديل</button><button class="danger" data-del="194">حذف</button></td></tr><tr><td>فندق فاملي سويت - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="195">تعديل</button><button class="danger" data-del="195">حذف</button></td></tr><tr><td>فندق فرح موتيل - دسمان</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="196">تعديل</button><button class="danger" data-del="196">حذف</button></td></tr><tr><td>فندق فرست بلازا  - المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="197">تعديل</button><button class="danger" data-del="197">حذف</button></td></tr><tr><td>فندق فلاوري هوليداي سويتس - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="198">تعديل</button><button class="danger" data-del="198">حذف</button></td></tr><tr><td>فندق فلورى هوليدز سويت  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="199">تعديل</button><button class="danger" data-del="199">حذف</button></td></tr><tr><td>فندق فور بوينتس شيراتون الكويت - القبلة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="200">تعديل</button><button class="danger" data-del="200">حذف</button></td></tr><tr><td>فندق فور سيزون (برج الشايع) - القبلة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="201">تعديل</button><button class="danger" data-del="201">حذف</button></td></tr><tr><td>فندق فينيسيا  - دسمان</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="202">تعديل</button><button class="danger" data-del="202">حذف</button></td></tr><tr><td>فندق كارلتون تاور - المنقف</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="203">تعديل</button><button class="danger" data-del="203">حذف</button></td></tr><tr><td>فندق كارلتون تاور الكويت - القبلة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="204">تعديل</button><button class="danger" data-del="204">حذف</button></td></tr><tr><td>فندق كراون بلازا - الفروانية</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="205">تعديل</button><button class="danger" data-del="205">حذف</button></td></tr><tr><td>فندق كراون تاور - الصالحية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="206">تعديل</button><button class="danger" data-del="206">حذف</button></td></tr><tr><td>فندق كريستال الخليج </td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="207">تعديل</button><button class="danger" data-del="207">حذف</button></td></tr><tr><td>فندق كوبثورن - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="208">تعديل</button><button class="danger" data-del="208">حذف</button></td></tr><tr><td>فندق كورت يارد ماريوت - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="209">تعديل</button><button class="danger" data-del="209">حذف</button></td></tr><tr><td>فندق كورت يارد ماريوت - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="210">تعديل</button><button class="danger" data-del="210">حذف</button></td></tr><tr><td>فندق كورتيارد - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="211">تعديل</button><button class="danger" data-del="211">حذف</button></td></tr><tr><td>فندق كوستا ديل سول - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="212">تعديل</button><button class="danger" data-del="212">حذف</button></td></tr><tr><td>فندق كوستا ديل سول - الشعب</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="213">تعديل</button><button class="danger" data-del="213">حذف</button></td></tr><tr><td>فندق كونتيننتال سويت  - الفروانية</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="214">تعديل</button><button class="danger" data-del="214">حذف</button></td></tr><tr><td>فندق كويت بالاس  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="215">تعديل</button><button class="danger" data-del="215">حذف</button></td></tr><tr><td>فندق كويت حياة - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="216">تعديل</button><button class="danger" data-del="216">حذف</button></td></tr><tr><td>فندق كويت ريزيدانس - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="217">تعديل</button><button class="danger" data-del="217">حذف</button></td></tr><tr><td>فندق كويت كونتيننتال - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="218">تعديل</button><button class="danger" data-del="218">حذف</button></td></tr><tr><td>فندق كوينز ان  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="219">تعديل</button><button class="danger" data-del="219">حذف</button></td></tr><tr><td>فندق لاجونا - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="220">تعديل</button><button class="danger" data-del="220">حذف</button></td></tr><tr><td>فندق لاماك - المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="221">تعديل</button><button class="danger" data-del="221">حذف</button></td></tr><tr><td>فندق لو جاز - حولي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="222">تعديل</button><button class="danger" data-del="222">حذف</button></td></tr><tr><td>فندق لو رويال - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="223">تعديل</button><button class="danger" data-del="223">حذف</button></td></tr><tr><td>فندق لو رويال اكسبرس - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="224">تعديل</button><button class="danger" data-del="224">حذف</button></td></tr><tr><td>فندق لو رويال اكسبرس - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="225">تعديل</button><button class="danger" data-del="225">حذف</button></td></tr><tr><td>فندق لو رويال تاور - القبلة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="226">تعديل</button><button class="danger" data-del="226">حذف</button></td></tr><tr><td>فندق لوجاز - حولي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="227">تعديل</button><button class="danger" data-del="227">حذف</button></td></tr><tr><td>فندق لوميير ديس إيتوال - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="228">تعديل</button><button class="danger" data-del="228">حذف</button></td></tr><tr><td>فندق لي رويال اكسبرس - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="229">تعديل</button><button class="danger" data-del="229">حذف</button></td></tr><tr><td>فندق ليدرز بلازا - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="230">تعديل</button><button class="danger" data-del="230">حذف</button></td></tr><tr><td>فندق ماجستيك - حولي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="231">تعديل</button><button class="danger" data-del="231">حذف</button></td></tr><tr><td>فندق ماجيك سويت - الرقعى</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="232">تعديل</button><button class="danger" data-del="232">حذف</button></td></tr><tr><td>فندق ماجيك سويت - بوليفارد السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="233">تعديل</button><button class="danger" data-del="233">حذف</button></td></tr><tr><td>فندق ماجيك سويت - صباح السالم</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="234">تعديل</button><button class="danger" data-del="234">حذف</button></td></tr><tr><td>فندق ماجيك سويت  - ابو حليفة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="235">تعديل</button><button class="danger" data-del="235">حذف</button></td></tr><tr><td>فندق ماجيك سويت  - الفحيحيل</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="236">تعديل</button><button class="danger" data-del="236">حذف</button></td></tr><tr><td>فندق ماجيك سويت  - المنقف</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="237">تعديل</button><button class="danger" data-del="237">حذف</button></td></tr><tr><td>فندق ماجيك سويت  - المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="238">تعديل</button><button class="danger" data-del="238">حذف</button></td></tr><tr><td>فندق مارينا الكويت - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="239">تعديل</button><button class="danger" data-del="239">حذف</button></td></tr><tr><td>فندق مارينا رويال - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="240">تعديل</button><button class="danger" data-del="240">حذف</button></td></tr><tr><td>فندق مركز المؤتمرات والأجنحة الملكية الفاخر</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="241">تعديل</button><button class="danger" data-del="241">حذف</button></td></tr><tr><td>فندق مها هاوس - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="242">تعديل</button><button class="danger" data-del="242">حذف</button></td></tr><tr><td>فندق موفنبيك - البدع</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="243">تعديل</button><button class="danger" data-del="243">حذف</button></td></tr><tr><td>فندق موفنبيك - المنطقة الحرة</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="244">تعديل</button><button class="danger" data-del="244">حذف</button></td></tr><tr><td>فندق ميراج  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="245">تعديل</button><button class="danger" data-del="245">حذف</button></td></tr><tr><td>فندق ميسوني - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="246">تعديل</button><button class="danger" data-del="246">حذف</button></td></tr><tr><td>فندق ميلينيوم - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="247">تعديل</button><button class="danger" data-del="247">حذف</button></td></tr><tr><td>فندق ميلينيوم سنترال - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="248">تعديل</button><button class="danger" data-del="248">حذف</button></td></tr><tr><td>فندق مينا هاوس  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="249">تعديل</button><button class="danger" data-del="249">حذف</button></td></tr><tr><td>فندق ميوزيكال هاوس  - حولي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="250">تعديل</button><button class="danger" data-del="250">حذف</button></td></tr><tr><td>فندق نوبل روز  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="251">تعديل</button><button class="danger" data-del="251">حذف</button></td></tr><tr><td>فندق نيكست بوينت - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="252">تعديل</button><button class="danger" data-del="252">حذف</button></td></tr><tr><td>فندق نيو بارك - ميدان حولي</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="253">تعديل</button><button class="danger" data-del="253">حذف</button></td></tr><tr><td>فندق هامبتون باي هيلتون - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="254">تعديل</button><button class="danger" data-del="254">حذف</button></td></tr><tr><td>فندق هلا هاوس موتيل - بنيد القار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="255">تعديل</button><button class="danger" data-del="255">حذف</button></td></tr><tr><td>فندق هوثورن - حولي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="256">تعديل</button><button class="danger" data-del="256">حذف</button></td></tr><tr><td>فندق هوليدي ان - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="257">تعديل</button><button class="danger" data-del="257">حذف</button></td></tr><tr><td>فندق هوليدي ان - الفروانية</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="258">تعديل</button><button class="danger" data-del="258">حذف</button></td></tr><tr><td>فندق هوليدي إن داون تاون - دسمان</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="259">تعديل</button><button class="danger" data-del="259">حذف</button></td></tr><tr><td>فندق هيلتون جاردن إن - أفنيوز مول</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="260">تعديل</button><button class="danger" data-del="260">حذف</button></td></tr><tr><td>فندق والدورف استوريا  - افنيوز مول</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="261">تعديل</button><button class="danger" data-del="261">حذف</button></td></tr><tr><td>فندق ومنتجع ارجان - البدع</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="262">تعديل</button><button class="danger" data-del="262">حذف</button></td></tr><tr><td>فندق ومنتجع الدانة - الفنطاس</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="263">تعديل</button><button class="danger" data-del="263">حذف</button></td></tr><tr><td>فندق ومنتجع أكوامارين - النويصيب</td><td>20.000 د.ك</td><td class="actions"><button class="ghost" data-edit="264">تعديل</button><button class="danger" data-del="264">حذف</button></td></tr><tr><td>فندق ومنتجع جميرا شاطئ المسيلة - البدع</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="265">تعديل</button><button class="danger" data-del="265">حذف</button></td></tr><tr><td>فندق ومنتجع رمال - البدع</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="266">تعديل</button><button class="danger" data-del="266">حذف</button></td></tr><tr><td>فندق ومنتجع سيشل - جليعة</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="267">تعديل</button><button class="danger" data-del="267">حذف</button></td></tr><tr><td>فندق ومنتجع شاطئ النخيل - البدع</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="268">تعديل</button><button class="danger" data-del="268">حذف</button></td></tr><tr><td>فندق ومنتجع كوبثورن سليل الجهراء</td><td>10.000 د.ك</td><td class="actions"><button class="ghost" data-edit="269">تعديل</button><button class="danger" data-del="269">حذف</button></td></tr><tr><td>فندق ومنتجع موفنبيك - البدع</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="270">تعديل</button><button class="danger" data-del="270">حذف</button></td></tr><tr><td>فندق ومنتجع نادي النخيل - البدع</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="271">تعديل</button><button class="danger" data-del="271">حذف</button></td></tr><tr><td>فندق وهج  - المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="272">تعديل</button><button class="danger" data-del="272">حذف</button></td></tr><tr><td>فندق يثرب  - الشرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="273">تعديل</button><button class="danger" data-del="273">حذف</button></td></tr><tr><td>قصر الثريا  - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="274">تعديل</button><button class="danger" data-del="274">حذف</button></td></tr><tr><td>فندق كراون - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="275">تعديل</button><button class="danger" data-del="275">حذف</button></td></tr><tr><td>مدينة الخيران</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="276">تعديل</button><button class="danger" data-del="276">حذف</button></td></tr><tr><td>منتجع سفير الجون - الجليعة</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="277">تعديل</button><button class="danger" data-del="277">حذف</button></td></tr><tr><td>منتجع صحارى للجولف - صبحان</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="278">تعديل</button><button class="danger" data-del="278">حذف</button></td></tr><tr><td>منتجع هيلتون الكويت - المنقف</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="279">تعديل</button><button class="danger" data-del="279">حذف</button></td></tr><tr><td>منتزه الخيران</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="280">تعديل</button><button class="danger" data-del="280">حذف</button></td></tr><tr><td>منتزه الوطنية - الخيران</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="281">تعديل</button><button class="danger" data-del="281">حذف</button></td></tr><tr><td>منتزه خليفة السياحي - الجليعة</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="282">تعديل</button><button class="danger" data-del="282">حذف</button></td></tr><tr><td>منتزه صالح شهاب السياحي - الجليعة</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="283">تعديل</button><button class="danger" data-del="283">حذف</button></td></tr><tr><td>فندق ست ريجيس (شيراتون سابقا) - السور</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="284">تعديل</button><button class="danger" data-del="284">حذف</button></td></tr><tr><td>ذا لوفتس الفنطاس</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="285">تعديل</button><button class="danger" data-del="285">حذف</button></td></tr><tr><td>فندق اربيلا البدع</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="286">تعديل</button><button class="danger" data-del="286">حذف</button></td></tr><tr><td>فندق جراند هايبر المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="287">تعديل</button><button class="danger" data-del="287">حذف</button></td></tr><tr><td>ابراج الكويت</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="288">تعديل</button><button class="danger" data-del="288">حذف</button></td></tr><tr><td>الموروث الشعبي</td><td>20.000 د.ك</td><td class="actions"><button class="ghost" data-edit="289">تعديل</button><button class="danger" data-del="289">حذف</button></td></tr><tr><td>شاليهات الدوحة</td><td>10.000 د.ك</td><td class="actions"><button class="ghost" data-edit="290">تعديل</button><button class="danger" data-del="290">حذف</button></td></tr><tr><td>كاظمة</td><td>10.000 د.ك</td><td class="actions"><button class="ghost" data-edit="291">تعديل</button><button class="danger" data-del="291">حذف</button></td></tr><tr><td>اسواق القرين</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="292">تعديل</button><button class="danger" data-del="292">حذف</button></td></tr><tr><td>افنيوز مول</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="293">تعديل</button><button class="danger" data-del="293">حذف</button></td></tr><tr><td>البحر سنتر</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="294">تعديل</button><button class="danger" data-del="294">حذف</button></td></tr><tr><td>البروميناد مول</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="295">تعديل</button><button class="danger" data-del="295">حذف</button></td></tr><tr><td>الحمراء مول</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="296">تعديل</button><button class="danger" data-del="296">حذف</button></td></tr><tr><td>الخيمة مول</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="297">تعديل</button><button class="danger" data-del="297">حذف</button></td></tr><tr><td>السلام مول</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="298">تعديل</button><button class="danger" data-del="298">حذف</button></td></tr><tr><td>العالمية مول</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="299">تعديل</button><button class="danger" data-del="299">حذف</button></td></tr><tr><td>العربيد بلازا</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="300">تعديل</button><button class="danger" data-del="300">حذف</button></td></tr><tr><td>الغوالي سنتر</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="301">تعديل</button><button class="danger" data-del="301">حذف</button></td></tr><tr><td>أمنية سنتر</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="302">تعديل</button><button class="danger" data-del="302">حذف</button></td></tr><tr><td>برج الحمراء</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="303">تعديل</button><button class="danger" data-del="303">حذف</button></td></tr><tr><td>بلازا</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="304">تعديل</button><button class="danger" data-del="304">حذف</button></td></tr><tr><td>بوليفارد</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="305">تعديل</button><button class="danger" data-del="305">حذف</button></td></tr><tr><td>ذا جيت مول?</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="306">تعديل</button><button class="danger" data-del="306">حذف</button></td></tr><tr><td>ذا كيوب مول</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="307">تعديل</button><button class="danger" data-del="307">حذف</button></td></tr><tr><td>سبنسر &amp; ماركس</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="308">تعديل</button><button class="danger" data-del="308">حذف</button></td></tr><tr><td>سنترال بلازا</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="309">تعديل</button><button class="danger" data-del="309">حذف</button></td></tr><tr><td>سوق السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="310">تعديل</button><button class="danger" data-del="310">حذف</button></td></tr><tr><td>سوق الفحيحيل الشعبي</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="311">تعديل</button><button class="danger" data-del="311">حذف</button></td></tr><tr><td>سوق المباركية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="312">تعديل</button><button class="danger" data-del="312">حذف</button></td></tr><tr><td>سوق شرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="313">تعديل</button><button class="danger" data-del="313">حذف</button></td></tr><tr><td>سيتي سنتر</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="314">تعديل</button><button class="danger" data-del="314">حذف</button></td></tr><tr><td>غاليريا 2000</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="315">تعديل</button><button class="danger" data-del="315">حذف</button></td></tr><tr><td>كويت ماجيك</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="316">تعديل</button><button class="danger" data-del="316">حذف</button></td></tr><tr><td>ليلي جاليري</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="317">تعديل</button><button class="danger" data-del="317">حذف</button></td></tr><tr><td>مارينا مول</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="318">تعديل</button><button class="danger" data-del="318">حذف</button></td></tr><tr><td>مجمع الأوقاف</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="319">تعديل</button><button class="danger" data-del="319">حذف</button></td></tr><tr><td>مجمع الأيوب</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="320">تعديل</button><button class="danger" data-del="320">حذف</button></td></tr><tr><td>مجمع البستان</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="321">تعديل</button><button class="danger" data-del="321">حذف</button></td></tr><tr><td>مجمع البيرق</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="322">تعديل</button><button class="danger" data-del="322">حذف</button></td></tr><tr><td>مجمع الثريا</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="323">تعديل</button><button class="danger" data-del="323">حذف</button></td></tr><tr><td>مجمع الدبوس</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="324">تعديل</button><button class="danger" data-del="324">حذف</button></td></tr><tr><td>مجمع الدبوس</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="325">تعديل</button><button class="danger" data-del="325">حذف</button></td></tr><tr><td>مجمع الدعيجاني سنتر</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="326">تعديل</button><button class="danger" data-del="326">حذف</button></td></tr><tr><td>مجمع الرحاب</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="327">تعديل</button><button class="danger" data-del="327">حذف</button></td></tr><tr><td>مجمع السميط بلازا</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="328">تعديل</button><button class="danger" data-del="328">حذف</button></td></tr><tr><td>مجمع الصالحية التجاري</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="329">تعديل</button><button class="danger" data-del="329">حذف</button></td></tr><tr><td>مجمع العثمان</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="330">تعديل</button><button class="danger" data-del="330">حذف</button></td></tr><tr><td>مجمع العنود</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="331">تعديل</button><button class="danger" data-del="331">حذف</button></td></tr><tr><td>مجمع الفنار</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="332">تعديل</button><button class="danger" data-del="332">حذف</button></td></tr><tr><td>مجمع الكوت</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="333">تعديل</button><button class="danger" data-del="333">حذف</button></td></tr><tr><td>مجمع المثني</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="334">تعديل</button><button class="danger" data-del="334">حذف</button></td></tr><tr><td>مجمع المغاتير التجاري</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="335">تعديل</button><button class="danger" data-del="335">حذف</button></td></tr><tr><td>مجمع المنشر</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="336">تعديل</button><button class="danger" data-del="336">حذف</button></td></tr><tr><td>مجمع المهلب</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="337">تعديل</button><button class="danger" data-del="337">حذف</button></td></tr><tr><td>مجمع النقرة الجنوبي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="338">تعديل</button><button class="danger" data-del="338">حذف</button></td></tr><tr><td>مجمع النقرة الشمالي</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="339">تعديل</button><button class="danger" data-del="339">حذف</button></td></tr><tr><td>مجمع اولمبيا</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="340">تعديل</button><button class="danger" data-del="340">حذف</button></td></tr><tr><td>مجمع أجيال</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="341">تعديل</button><button class="danger" data-del="341">حذف</button></td></tr><tr><td>مجمع أوتاد</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="342">تعديل</button><button class="danger" data-del="342">حذف</button></td></tr><tr><td>مجمع بيروت</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="343">تعديل</button><button class="danger" data-del="343">حذف</button></td></tr><tr><td>مجمع تالا</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="344">تعديل</button><button class="danger" data-del="344">حذف</button></td></tr><tr><td>مجمع دار العوضي</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="345">تعديل</button><button class="danger" data-del="345">حذف</button></td></tr><tr><td>مجمع زهرة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="346">تعديل</button><button class="danger" data-del="346">حذف</button></td></tr><tr><td>مجمع سليل الجهراء</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="347">تعديل</button><button class="danger" data-del="347">حذف</button></td></tr><tr><td>مجمع شاهه</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="348">تعديل</button><button class="danger" data-del="348">حذف</button></td></tr><tr><td>مجمع طيبة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="349">تعديل</button><button class="danger" data-del="349">حذف</button></td></tr><tr><td>مجمع مبارك الصيفي</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="350">تعديل</button><button class="danger" data-del="350">حذف</button></td></tr><tr><td>مجمع مريم التجاري</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="351">تعديل</button><button class="danger" data-del="351">حذف</button></td></tr><tr><td>مجمع مناور</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="352">تعديل</button><button class="danger" data-del="352">حذف</button></td></tr><tr><td>مجمع وارة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="353">تعديل</button><button class="danger" data-del="353">حذف</button></td></tr><tr><td>مركز الراية التجاري</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="354">تعديل</button><button class="danger" data-del="354">حذف</button></td></tr><tr><td>مركز سلطان</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="355">تعديل</button><button class="danger" data-del="355">حذف</button></td></tr><tr><td>مول °360?</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="356">تعديل</button><button class="danger" data-del="356">حذف</button></td></tr><tr><td>استراحة رحال النويصيب</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="357">تعديل</button><button class="danger" data-del="357">حذف</button></td></tr><tr><td>مجمع كوستا - السالمية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="358">تعديل</button><button class="danger" data-del="358">حذف</button></td></tr><tr><td>متحف الكويت الوطني</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="359">تعديل</button><button class="danger" data-del="359">حذف</button></td></tr><tr><td>مدينة الكويت</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="360">تعديل</button><button class="danger" data-del="360">حذف</button></td></tr><tr><td>الرقعي</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="361">تعديل</button><button class="danger" data-del="361">حذف</button></td></tr><tr><td>الشعب البحري</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="362">تعديل</button><button class="danger" data-del="362">حذف</button></td></tr><tr><td>شارع عمان</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="363">تعديل</button><button class="danger" data-del="363">حذف</button></td></tr><tr><td>ميدان حولي</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="364">تعديل</button><button class="danger" data-del="364">حذف</button></td></tr><tr><td>الحساوي</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="365">تعديل</button><button class="danger" data-del="365">حذف</button></td></tr><tr><td>العباسية</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="366">تعديل</button><button class="danger" data-del="366">حذف</button></td></tr><tr><td>الفروانية</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="367">تعديل</button><button class="danger" data-del="367">حذف</button></td></tr><tr><td>جليب الشيوخ</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="368">تعديل</button><button class="danger" data-del="368">حذف</button></td></tr><tr><td>سكن الجامعة</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="369">تعديل</button><button class="danger" data-del="369">حذف</button></td></tr><tr><td>الضجيج</td><td>4.000 د.ك</td><td class="actions"><button class="ghost" data-edit="370">تعديل</button><button class="danger" data-del="370">حذف</button></td></tr><tr><td>صبحان</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="371">تعديل</button><button class="danger" data-del="371">حذف</button></td></tr><tr><td>الجهراء الصناعية</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="372">تعديل</button><button class="danger" data-del="372">حذف</button></td></tr><tr><td>الري</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="373">تعديل</button><button class="danger" data-del="373">حذف</button></td></tr><tr><td>الشويخ الصناعية</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="374">تعديل</button><button class="danger" data-del="374">حذف</button></td></tr><tr><td>العارضية الصناعية</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="375">تعديل</button><button class="danger" data-del="375">حذف</button></td></tr><tr><td>امغره</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="376">تعديل</button><button class="danger" data-del="376">حذف</button></td></tr><tr><td>سكراب السيارات</td><td>20.000 د.ك</td><td class="actions"><button class="ghost" data-edit="377">تعديل</button><button class="danger" data-del="377">حذف</button></td></tr><tr><td>البدع</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="378">تعديل</button><button class="danger" data-del="378">حذف</button></td></tr><tr><td>البدع (ساحل انجفه)</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="379">تعديل</button><button class="danger" data-del="379">حذف</button></td></tr><tr><td>حديقة الشهيد</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="380">تعديل</button><button class="danger" data-del="380">حذف</button></td></tr><tr><td>الخفجي</td><td>50.000 د.ك</td><td class="actions"><button class="ghost" data-edit="381">تعديل</button><button class="danger" data-del="381">حذف</button></td></tr><tr><td>المطلاع الحدودي</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="382">تعديل</button><button class="danger" data-del="382">حذف</button></td></tr><tr><td>منفذ السالمي</td><td>20.000 د.ك</td><td class="actions"><button class="ghost" data-edit="383">تعديل</button><button class="danger" data-del="383">حذف</button></td></tr><tr><td>منفذ العبدلي</td><td>20.000 د.ك</td><td class="actions"><button class="ghost" data-edit="384">تعديل</button><button class="danger" data-del="384">حذف</button></td></tr><tr><td>منفذ النويصيب</td><td>20.000 د.ك</td><td class="actions"><button class="ghost" data-edit="385">تعديل</button><button class="danger" data-del="385">حذف</button></td></tr><tr><td>اسطبلات الاحمدي</td><td>10.000 د.ك</td><td class="actions"><button class="ghost" data-edit="386">تعديل</button><button class="danger" data-del="386">حذف</button></td></tr><tr><td>اسطبلات الجهراء</td><td>10.000 د.ك</td><td class="actions"><button class="ghost" data-edit="387">تعديل</button><button class="danger" data-del="387">حذف</button></td></tr><tr><td>الرحية</td><td>10.000 د.ك</td><td class="actions"><button class="ghost" data-edit="388">تعديل</button><button class="danger" data-del="388">حذف</button></td></tr><tr><td>السليل</td><td>10.000 د.ك</td><td class="actions"><button class="ghost" data-edit="389">تعديل</button><button class="danger" data-del="389">حذف</button></td></tr><tr><td>الوفرة الزراعية</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="390">تعديل</button><button class="danger" data-del="390">حذف</button></td></tr><tr><td>حظائر الوفرة</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="391">تعديل</button><button class="danger" data-del="391">حذف</button></td></tr><tr><td>كبد</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="392">تعديل</button><button class="danger" data-del="392">حذف</button></td></tr><tr><td>مزارع الابقار</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="393">تعديل</button><button class="danger" data-del="393">حذف</button></td></tr><tr><td>ضباط الحرس الوطني (ابوالحصانية)</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="394">تعديل</button><button class="danger" data-del="394">حذف</button></td></tr><tr><td>عريفجان</td><td>12.000 د.ك</td><td class="actions"><button class="ghost" data-edit="395">تعديل</button><button class="danger" data-del="395">حذف</button></td></tr><tr><td>منطقة المعسكرات</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="396">تعديل</button><button class="danger" data-del="396">حذف</button></td></tr><tr><td>الشحن الجوي</td><td>4.000 د.ك</td><td class="actions"><button class="ghost" data-edit="397">تعديل</button><button class="danger" data-del="397">حذف</button></td></tr><tr><td>مطار الجزيرة</td><td>4.000 د.ك</td><td class="actions"><button class="ghost" data-edit="398">تعديل</button><button class="danger" data-del="398">حذف</button></td></tr><tr><td>مطار الدولي</td><td>4.000 د.ك</td><td class="actions"><button class="ghost" data-edit="399">تعديل</button><button class="danger" data-del="399">حذف</button></td></tr><tr><td>مطار الكويتية</td><td>4.000 د.ك</td><td class="actions"><button class="ghost" data-edit="400">تعديل</button><button class="danger" data-del="400">حذف</button></td></tr><tr><td>مطار سعد العبدالله</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="401">تعديل</button><button class="danger" data-del="401">حذف</button></td></tr><tr><td>الروضتين</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="402">تعديل</button><button class="danger" data-del="402">حذف</button></td></tr><tr><td>الشعيبة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="403">تعديل</button><button class="danger" data-del="403">حذف</button></td></tr><tr><td>المقوع</td><td>5.000 د.ك</td><td class="actions"><button class="ghost" data-edit="404">تعديل</button><button class="danger" data-del="404">حذف</button></td></tr><tr><td>ميناء الدوحة</td><td>10.000 د.ك</td><td class="actions"><button class="ghost" data-edit="405">تعديل</button><button class="danger" data-del="405">حذف</button></td></tr><tr><td>ميناء الزور</td><td>19.000 د.ك</td><td class="actions"><button class="ghost" data-edit="406">تعديل</button><button class="danger" data-del="406">حذف</button></td></tr><tr><td>ميناء الشويخ</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="407">تعديل</button><button class="danger" data-del="407">حذف</button></td></tr><tr><td>ميناء عبدالله</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="408">تعديل</button><button class="danger" data-del="408">حذف</button></td></tr><tr><td>قصر العدل الرقعي</td><td>6.000 د.ك</td><td class="actions"><button class="ghost" data-edit="409">تعديل</button><button class="danger" data-del="409">حذف</button></td></tr><tr><td>قصر العدل القبلة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="410">تعديل</button><button class="danger" data-del="410">حذف</button></td></tr><tr><td>منطقة الصباح الصحية</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="411">تعديل</button><button class="danger" data-del="411">حذف</button></td></tr><tr><td>منافذ المطار</td><td>4.000 د.ك</td><td class="actions"><button class="ghost" data-edit="412">تعديل</button><button class="danger" data-del="412">حذف</button></td></tr><tr><td>سكن الاميري | Amiri Residence</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="413">تعديل</button><button class="danger" data-del="413">حذف</button></td></tr><tr><td>ميادين صباح الأحمد للرماية</td><td>7.000 د.ك</td><td class="actions"><button class="ghost" data-edit="414">تعديل</button><button class="danger" data-del="414">حذف</button></td></tr><tr><td>منطقة السفارات</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="415">تعديل</button><button class="danger" data-del="415">حذف</button></td></tr><tr><td>الصبية</td><td>20.000 د.ك</td><td class="actions"><button class="ghost" data-edit="416">تعديل</button><button class="danger" data-del="416">حذف</button></td></tr><tr><td>خروج من الدور</td><td>0.000 د.ك</td><td class="actions"><button class="ghost" data-edit="417">تعديل</button><button class="danger" data-del="417">حذف</button></td></tr><tr><td>فندق هيلتون تاور العاصمة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="418">تعديل</button><button class="danger" data-del="418">حذف</button></td></tr><tr><td>فندق بانوراما المهبولة</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="419">تعديل</button><button class="danger" data-del="419">حذف</button></td></tr><tr><td>العاصمة مول</td><td>8.000 د.ك</td><td class="actions"><button class="ghost" data-edit="420">تعديل</button><button class="danger" data-del="420">حذف</button></td></tr><tr><td>مطار الجزيرة T5</td><td>4.000 د.ك</td><td class="actions"><button class="ghost" data-edit="421">تعديل</button><button class="danger" data-del="421">حذف</button></td></tr><tr><td>مطار الكويتية T4</td><td>4.000 د.ك</td><td class="actions"><button class="ghost" data-edit="422">تعديل</button><button class="danger" data-del="422">حذف</button></td></tr><tr><td>مطار الدولي T1</td><td>4.000 د.ك</td><td class="actions"><button class="ghost" data-edit="423">تعديل</button><button class="danger" data-del="423">حذف</button></td></tr></tbody>
+            </table>
+          </details>
+        </div>
+
+        <div>
+          <h2 style="margin:10px 0 8px;font-size:20px">سجل الرحلات اليومية</h2>
+          <div class="inline">
+            <select id="payMethod" title="طريقة الدفع">
+              <option value="cash">نقدا</option>
+              <option value="knet">كي نت</option>
+              <option value="visa">فيزا</option>
+              <option value="master">ماستر كارد</option>
+              <option value="gcc">الشبكة الخليجية</option>
+            <option value="visa_local">فيزا محلية</option>
+              <option value="master_local">ماستر محلي</option>
+            </select>
+            
+<label class="toggle">
+  <input type="checkbox" id="autoBackup">
+  <span class="slider"></span>
+  <span class="label-text">تنزيل CSV تلقائي بعد كل تسجيل</span>
+</label>
+
+<style>
+.toggle {
+  display:flex;align-items:center;gap:10px;cursor:pointer;font-size:13px;color:var(--fg);
+}
+.toggle input {display:none;}
+.toggle .slider {
+  position:relative;width:42px;height:24px;background:#ccc;border-radius:24px;transition:background 0.3s ease;
+}
+.toggle .slider::before {
+  content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;background:#fff;border-radius:50%;transition:transform 0.3s ease;
+}
+.toggle input:checked + .slider {background:#3b82f6;} /* light blue like iOS */
+.toggle input:checked + .slider::before {transform:translateX(18px);}
+
+.baqi-pos{ color:#22c55e; } /* green-500 */
+.baqi-neg{ color:#ef4444; } /* red-500 */
+
+
+.net-pos{color:#22c55e}
+
+.net-neg{color:#ef4444}
+
+.net-match{color:#3b82f6}
+
+/* version-bar */
+.version-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;
+  background:rgba(240,240,240,0.95);color:#444;text-align:center;
+  font:13px 'Segoe UI', Tahoma, Arial, sans-serif;padding:4px 0;
+  box-shadow:0 -1px 3px rgba(0,0,0,0.1)}
+@media (max-width:480px){ .version-bar{font-size:12px} }
+body{padding-bottom:42px;}
+
+.statBaqiCard{background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 10px;}
+
+/* smart-footer */
+@keyframes pulseSoft { 0%{opacity:.8} 50%{opacity:1} 100%{opacity:.8} }
+.smart-footer{position:fixed;left:0;right:0;bottom:0;z-index:9999;
+  background:rgba(240,240,240,0.95);color:#444;text-align:center;
+  font:13px 'Segoe UI', Tahoma, Arial, sans-serif;padding:6px 8px;
+  box-shadow:0 -1px 3px rgba(0,0,0,0.1)}
+.smart-footer .blink{display:inline-block; animation:pulseSoft 10s ease-in-out infinite; margin-inline-end:4px}
+@media (max-width:480px){ .smart-footer{font-size:12px;padding:6px 6px} }
+body{padding-bottom:48px;}
+</style>
+
+          </div>
+
+          <div class="inline">
+            <input type="date" id="logDate">
+            <button id="btnExportDay" class="ghost">تصدير سجل اليوم</button>
+            <button id="btnExportAll" class="ghost">تصدير كل السجل</button>
+            <button id="btnClearDay" class="danger">مسح رحلات اليوم</button>
+            <button id="btnExportAndClearAll" class="danger" title="تصدير كل السجل ثم تصفيره">تصدير + تصفير</button>
+            <button id="btnClearAll" class="danger" title="تصفير كل السجل">تصفير كل السجل</button>
+          <button id="btnPdfWeek" class="ghost" style="margin-inline-start: 6px;">تقرير أسبوعي (PDF)</button><button id="btnPdfMonth" class="ghost" style="margin-inline-start: 6px;">تقرير شهري (PDF)</button></div>
+          <div id="totals" class="hint small">رحلات اليوم: <strong>1</strong> — الإجمالي: <strong>8.000 د.ك</strong> — العمولات: <strong>0.000 د.ك</strong> — الباقي: <strong>0.000 د.ك</strong> — إجمالي: <strong>8.000 د.ك</strong></div>
+          <table aria-label="سجل الرحلات">
+            <thead>
+              <tr>
+                <th>الوقت</th>
+                <th>المنطقة</th>
+                <th>طريقة الدفع</th>
+                <th>السعر</th>
+                <th>الباقي</th>
+                <th>عمولة</th>
+                <th>إجمالي</th>
+                <th>إزالة</th>
+              </tr>
+            </thead>
+            <tbody id="tripsBody"><tr><td>11:27</td><td>السالمية</td><td>نقدا</td><td>8.000 د.ك</td><td><span class="">0.000 د.ك</span></td><td>0.000 د.ك</td><td><span class="net-match">8.000 د.ك</span></td><td><button class="danger" data-del-trip="1761208048690">حذف</button></td></tr></tbody>
+          </table>
+
+          <details id="rangeSearch" style="margin-top:12px">
+            <summary>بحث بالتواريخ (مدى زمني)</summary>
+            <div class="inline">
+              <input type="date" id="fromDate">
+              <input type="date" id="toDate">
+              <select id="methodFilter" title="تصفية بطريقة الدفع (اختياري)">
+                <option value="">كل الطرق</option>
+                <option value="cash">نقدا</option>
+                <option value="knet">كي نت</option>
+                <option value="visa">فيزا</option>
+                <option value="master">ماستر كارد</option>
+                <option value="gcc">الشبكة الخليجية</option>
+                <option value="visa_local">فيزا محلية</option>
+                <option value="master_local">ماستر محلي</option>
+              </select>
+              <button id="btnFilterRange" class="ghost">بحث بالتاريخ</button>
+              <button id="btnExportRange" class="ghost">تصدير النتائج</button>
+              <button id="btnClearRange" class="danger">مسح النتائج</button>
+            </div>
+            <div id="totalsRange" class="hint small"></div>
+            <table aria-label="نتائج البحث بالتاريخ">
+              <thead>
+                <tr>
+                  <th>التاريخ</th>
+                  <th>الوقت</th>
+                  <th>المنطقة</th>
+                  <th>طريقة الدفع</th>
+                  <th>السعر</th>
+                  <th>عمولة</th>
+                  <th>إجمالي</th>
+                </tr>
+              </thead>
+              <tbody id="tripsRangeBody"></tbody>
+            </table>
+          </details>
+
+          <h3 style="margin-top:16px">إحصائيات</h3>
+          <div class="cards">
+            <div class="cardStat" id="statToday"><div class="small">اليوم</div><div><span class="lbl-trips">رحلات:</span> <b>1</b></div><div><span class="lbl-gross">إجمالي:</span> <b>8.000 د.ك</b></div><div><span class="lbl-net">صافي:</span> <b>8.000 د.ك</b></div></div>
+            <div class="cardStat" id="stat7"><div class="small">آخر 7 أيام</div><div><span class="lbl-trips">رحلات:</span> <b>1</b></div><div><span class="lbl-gross">إجمالي:</span> <b>8.000 د.ك</b></div><div><span class="lbl-net">صافي:</span> <b>8.000 د.ك</b></div></div>
+            <div class="cardStat" id="stat30"><div class="small">آخر 30 يوم</div><div><span class="lbl-trips">رحلات:</span> <b>1</b></div><div><span class="lbl-gross">إجمالي:</span> <b>8.000 د.ك</b></div><div><span class="lbl-net">صافي:</span> <b>8.000 د.ك</b></div></div>
+            <div class="cardStat" id="statYear"><div class="small">السنة 2025</div><div><span class="lbl-trips">رحلات:</span> <b>1</b></div><div><span class="lbl-gross">إجمالي:</span> <b>8.000 د.ك</b></div><div><span class="lbl-net">صافي:</span> <b>8.000 د.ك</b></div></div>
+<div class="cardStat" id="statBaqi"><div class="small">📊 إجمالي الباقي</div><div>باقي الرحلات: <b class="net-match">0.000 د.ك</b></div><div class="small">(موجبة: 0 / سالبة: 0)</div></div>
+          </div>
+
+          <details style="margin-top:12px">
+            <summary>إعداد عمولات الدفع</summary>
+            <div class="hint small">القيم الافتراضية: كي نت 0.015%، فيزا/ماستر 2.50%، الشبكة الخليجية 2.50%، نقدا 0% — ويمكن تعديلها.</div>
+            <table>
+              <thead><tr><th>الطريقة</th><th>العمولة %</th><th>حفظ</th></tr></thead>
+              <tbody>
+                <tr><td>نقدا</td><td><input type="number" step="0.001" id="fee_cash" value="0"></td><td><button class="primary" data-save-fee="cash">تحديث</button></td></tr>
+                <tr><td>كي نت</td><td><input type="number" step="0.001" id="fee_knet" value="0.015"></td><td><button class="primary" data-save-fee="knet">تحديث</button></td></tr>
+                <tr><td>فيزا</td><td><input type="number" step="0.01" id="fee_visa" value="2.5"></td><td><button class="primary" data-save-fee="visa">تحديث</button></td></tr>
+                <tr><td>ماستر كارد</td><td><input type="number" step="0.01" id="fee_master" value="2.5"></td><td><button class="primary" data-save-fee="master">تحديث</button></td></tr>
+                <tr><td>فيزا محلية</td><td><input type="number" step="0.01" id="fee_visa_local" value="2.0"></td><td><button class="primary" data-save-fee="visa_local">تحديث</button></td></tr>
+                <tr><td>ماستر محلي</td><td><input type="number" step="0.01" id="fee_master_local" value="2.0"></td><td><button class="primary" data-save-fee="master_local">تحديث</button></td></tr>
+                <tr><td>الشبكة الخليجية</td><td><input type="number" step="0.01" id="fee_gcc" value="2.5"></td><td><button class="primary" data-save-fee="gcc">تحديث</button></td></tr>
+              </tbody>
+            </table>
+            <button class="ghost" id="resetFees">استرجاع القيم الافتراضية</button>
+          </details>
+        </div>
+      </div>
+
+      <footer style="text-align: center;">© تنفيذ وفكرة المشروع: <b>وليد عبدالله الصالح - 456-1</b> — 🕓 آخر تحديث: <b>٢٢ أكتوبر ٢٠٢٥</b> — ⚙️ الإصدار: <b>1.7.12-20251022</b></footer>
+    </div>
+  </div>
+
+<script>
+var STORAGE_KEY = 'areas_pricing_v3';
+var TRIPS_KEY = 'airport_taxi_trips_v2';
+var FEES_KEY   = 'airport_taxi_fees_v1';
+var AUTOBACKUP_KEY = 'airport_taxi_autobackup_v1';
+
+function normalizeArabic(s){
+  if(!s) return '';
+  return String(s).trim()
+    .replace(/\u0640/g,'')
+    .replace(/[\u064B-\u0652]/g,'')
+    .replace(/[إأآا]/g,'ا')
+    .replace(/ى/g,'ي')
+    .replace(/ة/g,'ه')
+    .replace(/\s+/g,' ');
+}
+function todayISO(){ var d=new Date(); var y=d.getFullYear(); var m=d.getMonth()+1; var da=d.getDate(); if(m<10)m='0'+m; if(da<10)da='0'+da; return y+'-'+m+'-'+da; }
+function timeHM(ts){ var d=new Date(ts); var h=d.getHours(); var m=d.getMinutes(); if(h<10)h='0'+h; if(m<10)m='0'+m; return h+':'+m; }
+
+function fmtDateDMYFromISO(iso){ if(!iso) return ''; var p=String(iso).split('-'); if(p.length!==3) return iso; return p[2]+'/'+p[1]+'/'+p[0]; }
+
+var defaultFees = { cash:0, knet:0.015, visa:2.5, master:2.5, gcc:2.5, visa_local:2.0, master_local:2.0 };
+function loadFees(){ try{ var raw=localStorage.getItem(FEES_KEY); return raw? JSON.parse(raw): defaultFees; }catch(e){ return defaultFees; } }
+function saveFees(f){ try{ localStorage.setItem(FEES_KEY, JSON.stringify(f)); }catch(e){} }
+
+// ——— القائمة الافتراضية المختصرة (يمكن استيراد قائمتك الكاملة) ———
+var defaultData = [
+  { area:"ابو الحصانية", price: 7.000 },
+  { area:"ابوحليفة", price: 8.000 },
+  { area:"ابوفطيرة", price: 7.000 },
+  { area:"اشبيلية", price: 5.000 },
+  { area:"الاحمدي", price: 8.000 },
+  { area:"الاندلس", price: 6.000 },
+  { area:"الجابرية", price: 6.000 },
+  { area:"الجهراء", price: 8.000 },
+  // — بقية قائمتك الطويلة موجودة في النسخة السابقة ويمكن استيرادها CSV —
+];
+
+function loadData(){
+  try {
+    var raw = localStorage.getItem(STORAGE_KEY);
+    var base = raw ? JSON.parse(raw) : defaultData;
+    var out = [];
+    for(var i=0;i<base.length;i++){
+      var r = base[i];
+      out.push({ area: r.area, price: r.price, _n: normalizeArabic(r.area) });
+    }
+    return out;
+  } catch(e){ return defaultData; }
+}
+function saveData(arr){
+  try{
+    var slim = [];
+    for(var i=0;i<arr.length;i++){ slim.push({area:arr[i].area, price:arr[i].price}); }
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(slim));
+  }catch(e){}
+}
+
+function loadTrips(){ try{ var raw=localStorage.getItem(TRIPS_KEY); return raw? JSON.parse(raw): []; }catch(e){ return []; } }
+function saveTrips(list){ try{ localStorage.setItem(TRIPS_KEY, JSON.stringify(list)); }catch(e){} }
+
+var rows = loadData();
+if(!rows || !Array.isArray(rows) || !rows.length){
+  rows = defaultData.map(function(r){ return {area:r.area, price:r.price, _n: normalizeArabic(r.area)};});
+  saveData(rows);
+}
+(function ensureNewAirports(){
+  var toAdd = [
+    { area:"مطار الجزيرة T5", price:4.000 },
+    { area:"مطار الكويتية T4", price:4.000 },
+    { area:"مطار الدولي T1", price:4.000 }
+  ];
+  var changed=false;
+  for(var i=0;i<toAdd.length;i++){
+    var key = normalizeArabic(toAdd[i].area);
+    var exists=false;
+    for(var j=0;j<rows.length;j++){ if(rows[j]._n===key){ exists=true; break; } }
+    if(!exists){ rows.push({ area:toAdd[i].area, price:toAdd[i].price, _n:key }); changed=true; }
+  }
+  if(changed){ saveData(rows); }
+})();
+var trips = loadTrips();
+var fees  = loadFees();
+
+// DOM
+var q = document.getElementById('q');
+var res = document.getElementById('res');
+var areaInput = document.getElementById('areaInput');
+var priceInput = document.getElementById('priceInput');
+var tbody = document.getElementById('tbody');
+var tripsBody = document.getElementById('tripsBody');
+var totals = document.getElementById('totals');
+var logDate = document.getElementById('logDate');
+var payMethod = document.getElementById('payMethod');
+var autoBackup = document.getElementById('autoBackup');
+var statToday = document.getElementById('statToday');
+var stat7 = document.getElementById('stat7');
+var stat30 = document.getElementById('stat30');
+var statYear = document.getElementById('statYear');
+var fromDate = document.getElementById('fromDate');
+var toDate = document.getElementById('toDate');
+var tripsRangeBody = document.getElementById('tripsRangeBody');
+var totalsRange = document.getElementById('totalsRange');
+var btnFilterRange = document.getElementById('btnFilterRange');
+var btnExportRange = document.getElementById('btnExportRange');
+var btnClearRange = document.getElementById('btnClearRange');
+var methodFilter = document.getElementById('methodFilter');
+
+try{ autoBackup.checked = localStorage.getItem(AUTOBACKUP_KEY)==='1'; }catch(e){}
+if(autoBackup){ autoBackup.addEventListener('change', function(){ try{ localStorage.setItem(AUTOBACKUP_KEY, autoBackup.checked?'1':'0'); }catch(e){} }); }
+
+function fmtKWD(n){ return Number(n).toLocaleString('en-US',{minimumFractionDigits:3,maximumFractionDigits:3}) + ' د.ك'; }
+
+function renderTable(){
+  if(!tbody) return;
+  var html='';
+  for(var i=0;i<rows.length;i++){
+    var r = rows[i];
+    html += '<tr>'+
+      '<td>'+r.area+'</td>'+
+      '<td>'+fmtKWD(r.price)+'</td>'+
+      '<td class="actions">'+
+        '<button class="ghost" data-edit="'+i+'">تعديل</button>'+
+        '<button class="danger" data-del="'+i+'">حذف</button>'+
+      '</td>'+
+    '</tr>';
+  }
+  tbody.innerHTML = html;
+}
+
+function show(html){ res.innerHTML = html; }
+
+function feePercent(method){ return fees[method] != null ? Number(fees[method]) : 0; }
+function feeAmount(gross, method){ return (Number(gross)||0) * feePercent(method)/100; }
+
+function search(){
+  var term = normalizeArabic(q.value);
+  if(!term){ show('<span class="small">اكتب اسم المنطقة ثم اضغط بحث.</span>'); return; }
+  var exactIdx = -1; var matches = [];
+  for(var i=0;i<rows.length;i++){
+    if(rows[i]._n === term) exactIdx = i;
+    if(rows[i]._n.indexOf(term) !== -1) matches.push(rows[i]);
+  }
+  if(exactIdx !== -1){
+    var hit = rows[exactIdx];
+    show('<strong class="hl-area">'+hit.area+'</strong><br>السعر: <span class="hl-price">'+fmtKWD(hit.price)+'</span>'+
+         '<div class="inline" style="margin-top:10px;align-items:center;gap:8px">'+
+         '<input id="paidInline" type="number" step="0.001" placeholder="المدفوع" style="max-width:120px">'+
+         '<span class="small">الباقي: <b id="baqiInline">0.000 د.ك</b></span>'+
+         '<button class="ghost" id="editFromResult">تعديل</button>'+
+         '<input id="dateInline" type="date" style="max-width:140px"><button class="primary" id="logTrip" style="margin-inline-start:6px">سجّل الرحلة</button>'+
+         '</div>');
+    setTimeout(function(){
+      var b=document.getElementById('editFromResult'); if(b){ b.onclick=function(){ areaInput.value=hit.area; priceInput.value=Number(hit.price).toFixed(3); areaInput.focus(); }; }
+      var pin=document.getElementById('paidInline');
+      var bi=document.getElementById('baqiInline');
+      if(pin && bi){
+        function upd(){ var p=Number(pin.value)||0; var pr=Number(hit.price)||0; var diff=p-pr; var bq = diff>0? diff:0; bi.textContent = fmtKWD(diff); bi.classList.remove('baqi-pos','baqi-neg'); if(diff>0){ bi.classList.add('baqi-pos'); } else if(diff<0){ bi.classList.add('baqi-neg'); } }
+        pin.value = Number(hit.price).toFixed(3); upd();
+        pin.addEventListener('input', upd);
+      }
+      var l=document.getElementById('logTrip'); if(l){ l.onclick=function(){ var paidVal = (document.getElementById('paidInline')||{}).value || ''; var d=(document.getElementById('dateInline')||{}).value||''; addTrip(hit.area, hit.price, paidVal, d); } }
+      var di=document.getElementById('dateInline'); if(di){ try{ var t=new Date(); var y=t.getFullYear(); var m=('0'+(t.getMonth()+1)).slice(-2); var d=('0'+t.getDate()).slice(-2); di.value = y+'-'+m+'-'+d; }catch(e){} }
+    },0);
+  } else if(matches.length){
+    var list='';
+    for(var j=0;j<matches.length;j++){ var r=matches[j]; list += '<div><strong class="hl-area">'+r.area+'</strong><br>السعر: <span class="hl-price">'+fmtKWD(r.price)+'</span>'+            '<div class="inline" style="margin-top:6px;align-items:center;gap:8px">'+            '<input class="paidRow" type="number" step="0.001" placeholder="المدفوع" style="max-width:120px">'+            '<span class="small">الباقي: <b class="baqiRow">0.000 د.ك</b></span>'+            '<input class="dateRow" type="date" style="max-width:140px"><button class="primary" data-log-area="'+r.area+'" data-log-price="'+r.price+'">سجّل الرحلة</button></div></div>'+(j<matches.length-1?'<hr>':''); }
+    show(list);
+  } else {
+    show('<span style="color:#ef4444">لا توجد نتائج مطابقة.</span>');
+  }
+}
+
+document.getElementById('btnSearch').addEventListener('click', search);
+q.addEventListener('keydown', function(e){ if(e.key==='Enter'){ search(); } });
+document.getElementById('btnClear').addEventListener('click', function(){ q.value=''; res.textContent=''; q.focus(); });
+
+function addTrip(area, price, paid, dateStr){
+  var method = payMethod.value;
+  var feeP = feePercent(method);
+  var fee = feeAmount(price, method);
+  var p = (paid!=='' && typeof paid!=='undefined') ? (Number(paid)||0) : null; var diff = (p!=null? p : 0) - (Number(price)||0); var baqi = (p!=null? diff : 0); var net = ((p!=null? p : (Number(price)||0)) - fee);
+  var entry = { ts: Date.now(), date: todayISO(), area: area, price: Number(price), method: method, feeP: feeP, fee: fee, baqi: baqi, paid: (p!=null?p:undefined), net: net };
+  trips.push(entry); saveTrips(trips); renderTrips(); updateStats();
+  show('<span class="small">تم تسجيل الرحلة: '+area+' — طريقة '+prettyMethod(method)+' — الإجمالي '+fmtKWD(price)+' — عمولة '+fmtKWD(fee)+' — إجمالي '+fmtKWD(net)+'</span>');
+}
+
+function renderTrips(){
+  var day = logDate.value || todayISO();
+  var rowsDay = [];
+  var gross = 0, totalFee=0, net=0, count=0, baqiSum=0;
+  for(var i=0;i<trips.length;i++){
+    if(trips[i].date === day){ rowsDay.push(trips[i]); var P = Number(trips[i].price)||0; var Paid=(trips[i].paid!=null? Number(trips[i].paid)||0 : null); gross += P; totalFee += Number(trips[i].fee)||0; net += (Paid!=null? Paid : P) - (Number(trips[i].fee)||0); baqiSum += Number(trips[i].baqi)||0; count++; }
+  }
+  var html='';
+  for(var j=0;j<rowsDay.length;j++){
+    var r = rowsDay[j];
+    html += '<tr>'+
+      '<td>'+timeHM(r.ts)+'</td>'+
+      '<td>'+r.area+'</td>'+
+      '<td>'+prettyMethod(r.method)+'</td>'+
+      '<td>'+fmtKWD(r.price)+'</td>'+
+      '<td>'+ (function(){ var d=(Number(r.paid)||0)-(Number(r.price)||0); var cls = d>0?'baqi-pos':(d<0?'baqi-neg':''); return '<span class=\''+cls+'\'>'+fmtKWD(d)+'</span>'; })() +'</td>'+
+      '<td>'+fmtKWD(r.fee)+'</td>'+
+      '<td>'+ (function(){ var price=Number(r.price)||0; var paid=(r.paid!=null? Number(r.paid)||0 : price); var diff=paid-price; var cls = (diff===0)? 'net-match' : (diff>0? 'net-pos' : 'net-neg'); return '<span class=\''+cls+'\'>'+fmtKWD(Number(r.net)||0)+'</span>'; })() +'</td>'+
+      '<td><button class="danger" data-del-trip="'+r.ts+'">حذف</button></td>'+
+    '</tr>';
+  }
+  tripsBody.innerHTML = html || '<tr><td colspan="8" style="text-align:center;color:#94a3b8">لا رحلات لهذا اليوم</td></tr>';
+  totals.innerHTML = 'رحلات اليوم: <strong>'+count+'</strong> — الإجمالي: <strong>'+fmtKWD(gross)+'</strong> — العمولات: <strong>'+fmtKWD(totalFee)+'</strong> — الباقي: <strong>'+fmtKWD(baqiSum)+'</strong> — إجمالي: <strong>'+fmtKWD(net)+'</strong>';
+}
+
+function prettyMethod(k){ var map = {cash:'نقدا', knet:'كي نت', visa:'فيزا', master:'ماستر كارد', gcc:'الشبكة الخليجية', visa_local:'فيزا محلية', master_local:'ماستر محلي'}; return map[k]||k; }
+
+function deleteTrip(ts){ var idx=-1; for(var i=0;i<trips.length;i++){ if(String(trips[i].ts)===String(ts)){ idx=i; break; } } if(idx!==-1){ trips.splice(idx,1); saveTrips(trips); renderTrips(); updateStats(); } }
+
+function clearDay(){ var day = logDate.value || todayISO(); if(!confirm('مسح كل رحلات يوم '+day+'؟')) return; var keep=[]; for(var i=0;i<trips.length;i++){ if(trips[i].date!==day) keep.push(trips[i]); } trips = keep; saveTrips(trips); renderTrips(); updateStats(); }
+
+function exportTripsCSV(list, name){
+  var lines=['التاريخ,الوقت,المنطقة,طريقة الدفع,السعر,عمولة (%),قيمة العمولة,إجمالي'];
+  for(var i=0;i<list.length;i++){
+    var r=list[i];
+    lines.push([
+      fmtDateDMYFromISO(r.date),
+      timeHM(r.ts),
+      '"'+String(r.area||'').replace(/"/g,'""')+'"',
+      prettyMethod(r.method),
+      r.price, r.feeP, r.fee, r.net
+    ].join(','));
+  }
+  var BOM='\uFEFF';
+  var blob = new Blob([BOM + lines.join('\n')], {type:'text/csv;charset=utf-8;'});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+}
+
+function rangeStats(days){ var now = Date.now(); var fromTs = now - days*24*60*60*1000; var gross=0, fee=0, net=0, count=0; for(var i=0;i<trips.length;i++){ var t=trips[i]; if((+t.ts||0) >= fromTs){ var P=(+t.price||0); var Paid=(t.paid!=null? (+t.paid||0) : null); gross+=P; fee+=(+t.fee||0); net+= (Paid!=null? Paid : P) - (+t.fee||0); count++; } } return {count:count,gross:gross,fee:fee,net:net}; }
+
+function yearStats(){
+  var now = new Date();
+  var y = now.getFullYear();
+  var gross=0, fee=0, net=0, count=0;
+  for(var i=0;i<trips.length;i++){
+    var t = trips[i];
+    // t.date is 'YYYY-MM-DD'
+    if(String(t.date).slice(0,4) == String(y)){
+      gross += (+t.price||0);
+      fee   += (+t.fee||0);
+      net   += (+t.net||0);
+      count++;
+    }
+  }
+  return {count:count,gross:gross,fee:fee,net:net,year:y};
+}
+
+
+function updateStats(){
+  var day = todayISO(); var c=0,g=0,f=0,n=0;
+  for(var i=0;i<trips.length;i++){ if(trips[i].date===day){ c++; g+=Number(trips[i].price)||0; f+=Number(trips[i].fee)||0; n+=Number(trips[i].net)||0; 
+  var sb=document.getElementById('statBaqi'); if(sb){ var cls = totalBaqi>0?'baqi-pos':(totalBaqi<0?'baqi-neg':''); sb.innerHTML = '<div class="small">إجمالي الباقي</div>' + '<div>باقي الرحلات: <b class="'+cls+'">'+fmtKWD(totalBaqi)+'</b></div>'; 
+  // بطاقة "إجمالي الباقي" (تعرض حتى بدون رحلات)
+  var totalBaqi=0, countPos=0, countNeg=0;
+  try{
+    for(var k=0;k<trips.length;k++){
+      var P = Number(trips[k].price)||0;
+      var Paid = (trips[k].paid!=null? Number(trips[k].paid)||0 : null);
+      if(Paid!=null){
+        var diff = Paid - P;
+        totalBaqi += diff;
+        if(diff>0) countPos++;
+        else if(diff<0) countNeg++;
+      }
+    }
+  }catch(e){}
+  var sb = document.getElementById('statBaqi');
+  if(sb){
+    var cls = totalBaqi>0 ? 'baqi-pos' : (totalBaqi<0 ? 'baqi-neg' : 'net-match');
+    sb.innerHTML = '<div class="small">📊 إجمالي الباقي</div>' +
+                   '<div>باقي الرحلات: <b class="'+cls+'">'+fmtKWD(totalBaqi)+'</b></div>' +
+                   '<div class="small">(موجبة: '+countPos+' / سالبة: '+countNeg+')</div>';
+  }
+}
+} }
+  statToday.innerHTML = '<div class="small">اليوم</div><div><span class="lbl-trips">رحلات:</span> <b>'+c+'</b></div><div><span class="lbl-gross">إجمالي:</span> <b>'+fmtKWD(g)+'</b></div><div><span class="lbl-net">صافي:</span> <b>'+fmtKWD(n)+'</b></div>';
+  var s7=rangeStats(7); stat7.innerHTML = '<div class="small">آخر 7 أيام</div><div><span class="lbl-trips">رحلات:</span> <b>'+s7.count+'</b></div><div><span class="lbl-gross">إجمالي:</span> <b>'+fmtKWD(s7.gross)+'</b></div><div><span class="lbl-net">صافي:</span> <b>'+fmtKWD(s7.net)+'</b></div>';
+  var s30=rangeStats(30); stat30.innerHTML = '<div class="small">آخر 30 يوم</div><div><span class="lbl-trips">رحلات:</span> <b>'+s30.count+'</b></div><div><span class="lbl-gross">إجمالي:</span> <b>'+fmtKWD(s30.gross)+'</b></div><div><span class="lbl-net">صافي:</span> <b>'+fmtKWD(s30.net)+'</b></div>';
+  var sy=yearStats(); if(typeof statYear!=='undefined' && statYear){ statYear.innerHTML = '<div class="small">السنة '+sy.year+'</div><div><span class="lbl-trips">رحلات:</span> <b>'+sy.count+'</b></div><div><span class="lbl-gross">إجمالي:</span> <b>'+fmtKWD(sy.gross)+'</b></div><div><span class="lbl-net">صافي:</span> <b>'+fmtKWD(sy.net)+'</b></div>'; }
+}
+
+function filterTripsByDate(){
+  var fromVal = fromDate && fromDate.value ? fromDate.value : '';
+  var toVal = toDate && toDate.value ? toDate.value : '';
+  if(!fromVal && !toVal){ alert('اختر تاريخ (من) أو (إلى)'); return; }
+  var fromTs = fromVal ? new Date(fromVal+'T00:00:00').getTime() : -Infinity;
+  var toTs = toVal ? new Date(toVal+'T23:59:59').getTime() : Infinity;
+  var methodSel = methodFilter && methodFilter.value ? methodFilter.value : '';
+  var list=[]; var gross=0, fee=0, net=0, count=0;
+  for(var i=0;i<trips.length;i++){
+    var t = trips[i]; var ts = Number(t.ts)||0; var methodOk = !methodSel || t.method===methodSel;
+    if(ts>=fromTs && ts<=toTs && methodOk){ list.push(t); var P=(+t.price||0); var Paid=(t.paid!=null? (+t.paid||0) : null); gross+=P; fee+=(+t.fee||0); net+= (Paid!=null? Paid : P) - (+t.fee||0); count++; }
+  }
+  var html='';
+  for(var j=0;j<list.length;j++){
+    var r=list[j];
+    html += '<tr>'+
+      '<td>'+fmtDateDMYFromISO(r.date)+'</td>'+
+      '<td>'+timeHM(r.ts)+'</td>'+
+      '<td>'+r.area+'</td>'+
+      '<td>'+prettyMethod(r.method)+'</td>'+
+      '<td>'+fmtKWD(r.price)+'</td>'+
+      '<td>'+ (function(){ var d=(Number(r.paid)||0)-(Number(r.price)||0); var cls = d>0?'baqi-pos':(d<0?'baqi-neg':''); return '<span class=\''+cls+'\'>'+fmtKWD(d)+'</span>'; })() +'</td>'+
+      '<td>'+fmtKWD(r.fee)+'</td>'+
+      '<td>'+ (function(){ var price=Number(r.price)||0; var paid=(r.paid!=null? Number(r.paid)||0 : price); var diff=paid-price; var cls = (diff===0)? 'net-match' : (diff>0? 'net-pos' : 'net-neg'); return '<span class=\''+cls+'\'>'+fmtKWD(Number(r.net)||0)+'</span>'; })() +'</td>'+
+    '</tr>';
+  }
+  tripsRangeBody.innerHTML = html || '<tr><td colspan="8" style="text-align:center;color:#94a3b8">لا نتائج ضمن المدى المحدد</td></tr>';
+  totalsRange.innerHTML = 'عدد الرحلات: <strong>'+count+'</strong> — الإجمالي: <strong>'+fmtKWD(gross)+'</strong> — العمولات: <strong>'+fmtKWD(fee)+'</strong> — إجمالي: <strong>'+fmtKWD(net)+'</strong>';
+}
+
+function exportRangeCSV(){
+  var fromVal = fromDate && fromDate.value ? fromDate.value : '';
+  var toVal = toDate && toDate.value ? toDate.value : '';
+  var fromTs = fromVal ? new Date(fromVal+'T00:00:00').getTime() : -Infinity;
+  var toTs = toVal ? new Date(toVal+'T23:59:59').getTime() : Infinity;
+  var methodSel = methodFilter && methodFilter.value ? methodFilter.value : '';
+  var list=[];
+  for(var i=0;i<trips.length;i++){
+    var t=trips[i]; var ts=+t.ts||0; var methodOk = !methodSel || t.method===methodSel;
+    if(ts>=fromTs && ts<=toTs && methodOk) list.push(t);
+  }
+  exportTripsCSV(list, 'trips_'+(fromVal||'from')+'_'+(toVal||'to')+(methodSel?('_'+methodSel):'')+'.csv');
+}
+
+// أحداث عامة
+
+document.getElementById('btnSave').addEventListener('click', function(){
+  var area = areaInput.value ? areaInput.value.trim() : '';
+  var price = Number(priceInput.value);
+  if(!area){ show('<span style="color:#ef4444">يرجى إدخال اسم المنطقة.</span>'); return; }
+  if(isNaN(price)){ show('<span style="color:#ef4444">يرجى إدخال سعر صحيح (مثال 7.000).</span>'); return; }
+  var key = normalizeArabic(area);
+  var idx=-1; for(var i=0;i<rows.length;i++){ if(rows[i]._n===key){ idx=i; break; } }
+  if(idx===-1){ for(var j=0;j<rows.length;j++){ if(rows[j]._n.indexOf(key)!==-1){ idx=j; break; } } }
+  var record = { area: area, price: price, _n: key };
+  if(idx!==-1){ rows[idx]=record; show('<span class="small">تم تحديث السعر.</span>'); }
+  else{ rows.push(record); show('<span class="small">تمت إضافة المنطقة.</span>'); }
+  saveData(rows); renderTable();
+});
+
+document.getElementById('btnDelete').addEventListener('click', function(){
+  var area = areaInput.value ? areaInput.value.trim() : '';
+  if(!area){ show('<span style="color:#ef4444">اكتب اسم المنطقة المراد حذفها ثم اضغط حذف.</span>'); return; }
+  var key = normalizeArabic(area);
+  var idx=-1; for(var i=0;i<rows.length;i++){ if(rows[i]._n===key){ idx=i; break; } }
+  if(idx===-1){ show('<span style="color:#ef4444">المنطقة غير موجودة.</span>'); return; }
+  if(confirm('تأكيد حذف هذه المنطقة؟')){ rows.splice(idx,1); saveData(rows); renderTable(); show('<span class="small">تم الحذف.</span>'); }
+});
+
+var csvInput = document.getElementById('csv');
+if(csvInput){
+  csvInput.addEventListener('change', function(e){
+    var file = e && e.target && e.target.files && e.target.files[0];
+    if(!file) return;
+    var reader = new FileReader();
+    reader.onload = function(){
+      var text = String(reader.result || '');
+      text = text.replace(/^\uFEFF/, '');
+      var lines = text.split(/\r?\n/);
+      var out = [];
+      for(var i=0;i<lines.length;i++){
+        var line = lines[i]; if(!line || !line.trim()) continue;
+        var parts = line.split(',');
+        var area = parts[0] ? parts[0].trim().replace(/^"|"$/g,'').replace(/""/g,'"') : '';
+        var p = parts[1] ? Number(parts[1].trim()) : '';
+        if(!area) continue;
+        out.push({area:area, price: isNaN(p)? '' : p});
+      }
+      if(out.length){ rows = []; for(var k=0;k<out.length;k++){ rows.push({area:out[k].area, price:out[k].price, _n: normalizeArabic(out[k].area)}); }
+        saveData(rows); renderTable(); show('<span class="small">تم الاستيراد.</span>'); }
+    };
+    reader.readAsText(file);
+  });
+}
+
+function refreshFeesUI(){ var ids=['cash','knet','visa','master','visa_local','master_local','gcc']; for(var i=0;i<ids.length;i++){ var el=document.getElementById('fee_'+ids[i]); if(el){ el.value = fees[ids[i]] != null ? fees[ids[i]] : defaultFees[ids[i]]; } } }
+
+document.addEventListener('click', function(e){
+  var t = e.target;
+  if(t && t.getAttribute('data-edit-area') !== null){ var a=t.getAttribute('data-edit-area'); var p=Number(t.getAttribute('data-edit-price'))||0; var ai=document.getElementById('areaInput'); var pi=document.getElementById('priceInput'); if(ai) ai.value=a; if(pi) pi.value=p.toFixed(3); if(ai) ai.focus(); }
+
+  if(t && t.getAttribute('data-edit') !== null){ var i = Number(t.getAttribute('data-edit')); var r = rows[i]; areaInput.value = r.area; priceInput.value = Number(r.price).toFixed(3); areaInput.focus(); }
+  if(t && t.getAttribute('data-del') !== null){ var i2 = Number(t.getAttribute('data-del')); if(confirm('تأكيد الحذف؟')){ rows.splice(i2,1); saveData(rows); renderTable(); } }
+  if(t && t.getAttribute('data-log-area') !== null){ var a = t.getAttribute('data-log-area'); var p = Number(t.getAttribute('data-log-price')); var wrap=t.closest('div'); var pin=wrap?wrap.querySelector('.paidRow'):null; var pv=pin?pin.value:''; var di=wrap?wrap.querySelector('.dateRow'):null; var dv=di?di.value:''; addTrip(a,p,pv,dv); }
+  if(t && t.getAttribute('data-del-trip') !== null){ deleteTrip(t.getAttribute('data-del-trip')); }
+  if(t && t.getAttribute('data-save-fee') !== null){ var key = t.getAttribute('data-save-fee'); var input = document.getElementById('fee_'+key); var val = Number(input && input.value); if(isNaN(val) || val<0){ alert('أدخل نسبة صحيحة للعمولة'); return; } fees[key]=val; saveFees(fees); alert('تم تحديث عمولة '+prettyMethod(key)+' إلى '+val+'%'); }
+});
+
+function clearAllTrips(){ if(!confirm('هل تريد تصفير كل السجل (جميع الرحلات)؟')) return; trips = []; saveTrips(trips); renderTrips(); updateStats(); if(tripsRangeBody) tripsRangeBody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:#94a3b8">—</td></tr>'; if(totalsRange) totalsRange.textContent=''; show('<span class="small">تم تصفير الإحصائيات والسجل.</span>'); }
+function exportAndClearAll(){ var stamp = todayISO(); exportTripsCSV(trips, 'trips_all_'+stamp+'.csv'); clearAllTrips(); }
+
+var resetBtn = document.getElementById('resetFees'); if(resetBtn){ resetBtn.addEventListener('click', function(){ if(confirm('هل تريد استرجاع القيم الافتراضية للعمولات؟')){ fees = Object.assign({}, defaultFees); saveFees(fees); refreshFeesUI(); alert('تمت استعادة القيم الافتراضية.'); } }); }
+
+function updateAll(){ try{ renderTable(); }catch(e){} try{ renderTrips(); }catch(e){} try{ updateStats(); }catch(e){ if(statToday){ statToday.innerHTML='<div class="small">اليوم</div><div><span class="lbl-trips">رحلات:</span> <b>0</b></div><div><span class="lbl-gross">إجمالي:</span> <b>0.000 د.ك</b></div><div><span class="lbl-net">صافي:</span> <b>0.000 د.ك</b></div>'; } if(stat7){ stat7.innerHTML='<div class="small">آخر 7 أيام</div><div><span class="lbl-trips">رحلات:</span> <b>0</b></div><div><span class="lbl-gross">إجمالي:</span> <b>0.000 د.ك</b></div><div><span class="lbl-net">صافي:</span> <b>0.000 د.ك</b></div>'; } if(stat30){ stat30.innerHTML='<div class="small">آخر 30 يوم</div><div><span class="lbl-trips">رحلات:</span> <b>0</b></div><div><span class="lbl-gross">إجمالي:</span> <b>0.000 د.ك</b></div><div><span class="lbl-net">صافي:</span> <b>0.000 د.ك</b></div>'; } if(typeof statYear!=='undefined' && statYear){ statYear.innerHTML='<div class="small">السنة '+(new Date().getFullYear())+'</div><div><span class="lbl-trips">رحلات:</span> <b>0</b></div><div><span class="lbl-gross">إجمالي:</span> <b>0.000 د.ك</b></div><div><span class="lbl-net">صافي:</span> <b>0.000 د.ك</b></div>'; } } try{ refreshFeesUI(); }catch(e){} }
+
+logDate.value = todayISO();
+updateAll();
+
+if(btnFilterRange){ btnFilterRange.addEventListener('click', filterTripsByDate); }
+if(btnExportRange){ btnExportRange.addEventListener('click', exportRangeCSV); }
+if(btnClearRange){ btnClearRange.addEventListener('click', function(){ if(fromDate) fromDate.value=''; if(toDate) toDate.value=''; if(tripsRangeBody) tripsRangeBody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:#94a3b8">—</td></tr>'; if(totalsRange) totalsRange.textContent=''; }); }
+
+document.getElementById('btnClearDay').addEventListener('click', clearDay);
+document.getElementById('btnExportDay').addEventListener('click', function(){ var day = logDate.value || todayISO(); var list=[]; for(var i=0;i<trips.length;i++){ if(trips[i].date===day) list.push(trips[i]); } exportTripsCSV(list, 'trips_'+day+'.csv'); setTimeout(function(){ if(list.length && confirm('تم تصدير سجل اليوم. هل تريد تصفير إحصائيات هذا اليوم فقط؟')){ clearDay(); } }, 150); });
+document.getElementById('btnExportAll').addEventListener('click', function(){ exportTripsCSV(trips, 'trips_all.csv'); setTimeout(function(){ if(trips.length && confirm('تم تصدير كل السجل. هل تريد أرشفة السجل وتصفير الإحصائيات الآن؟')){ archiveAndResetTrips(); } }, 150); });
+document.getElementById('btnClearAll').addEventListener('click', clearAllTrips);
+document.getElementById('btnExportAndClearAll').addEventListener('click', exportAndClearAll);
+
+var btnExportPrices = document.getElementById('btnExport'); if(btnExportPrices){ btnExportPrices.addEventListener('click', function(){ var lines=['المنطقة,السعر']; for(var i=0;i<rows.length;i++){ lines.push('"'+rows[i].area.replace(/"/g,'""')+'",'+rows[i].price); } var BOM='\uFEFF'; var blob = new Blob([BOM + lines.join('\n')], {type:'text/csv;charset=utf-8;'}); var url = URL.createObjectURL(blob); var a=document.createElement('a'); a.href=url; a.download='areas_prices.csv'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url); }); }
+
+var btnReset = document.getElementById('btnReset'); if(btnReset){ btnReset.addEventListener('click', function(){ if(confirm('إرجاع البيانات الافتراضية لقائمة الأسعار؟')){ localStorage.removeItem(STORAGE_KEY); rows=loadData(); renderTable(); show('<span class="small">تمت إعادة القائمة الافتراضية.</span>'); } }); }
+
+function archiveAndResetTrips(){ try { var key = 'airport_taxi_trips_archive_' + todayISO() + '_' + Date.now(); localStorage.setItem(key, JSON.stringify(trips||[])); } catch(e){} trips = []; saveTrips(trips); try{ renderTrips(); updateStats(); }catch(e){} alert('تمت الأرشفة والتصفير.'); }
+
+// === AutoBackup iOS Toggle ===
+const autoInput = document.getElementById('autoBackup');
+if(autoInput){
+  const saved = localStorage.getItem('autoBackup') === 'true';
+  autoInput.checked = saved;
+  autoInput.addEventListener('change', ()=>{
+    localStorage.setItem('autoBackup', autoInput.checked);
+  });
+}
+
+// Extend addTrip function for automatic CSV export
+const origAddTrip = typeof addTrip === 'function' ? addTrip : null;
+if(origAddTrip){
+  window.addTrip = function(...args){
+    origAddTrip(...args);
+    if(localStorage.getItem('autoBackup') === 'true'){
+      const stamp = todayISO();
+      exportTripsCSV(trips, 'trips_auto_'+stamp+'.csv');
+    }
+  };
+}
+
+</script>
+<div id="smartFooter" class="smart-footer" style="text-align: center; font-size: 13px;">© تنفيذ وفكرة المشروع: <b>وليد عبدالله الصالح - 456-1</b> — 🕓 آخر تحديث: <b>٢٢ أكتوبر ٢٠٢٥</b> — ⚙️ الإصدار: <b>1.7.12-20251022</b></div>
+
+<script>
+/* footer-meta */
+// مستقبلًا يمكن تحديث التاريخ برمجيًا هكذا:
+// document.getElementById('lastUpd').textContent = new Date().toLocaleDateString('ar-KW', {year:'numeric', month:'long', day:'numeric'});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+/* === Footer Sync (v6) — write single centered line into BOTH <footer> and #smartFooter === */
+(function () {
+  function run() {
+    try {
+      const AUTHOR = "وليد عبدالله الصالح - 456-1";
+      const BASE_VERSION = "1.7.12"; // bump when major features change
+      const dMod = new Date(document.lastModified);
+      const d = isNaN(dMod.getTime()) ? new Date() : dMod;
+
+      const localeOpts = { year:'numeric', month:'long', day:'numeric' };
+      const lastUpdStr = d.toLocaleDateString('ar-KW', localeOpts);
+
+      const yyyy = d.getFullYear();
+      const mm = String(d.getMonth()+1).padStart(2,'0');
+      const dd = String(d.getDate()).padStart(2,'0');
+      const fullVersion = BASE_VERSION + "-" + yyyy + mm + dd;
+
+      const line = `© تنفيذ وفكرة المشروع: <b>${AUTHOR}</b> — 🕓 آخر تحديث: <b>${lastUpdStr}</b> — ⚙️ الإصدار: <b>${fullVersion}</b>`;
+
+      // 1) Update fixed smart footer if exists
+      var sf = document.getElementById('smartFooter');
+      if (sf) {
+        sf.style.textAlign = "center";
+        sf.style.fontSize = "13px";
+        sf.innerHTML = line;
+      }
+      // 2) Update the in-card <footer> (static) if exists
+      var foot = document.querySelector('footer');
+      if (foot) {
+        foot.style.textAlign = "center";
+        foot.innerHTML = line;
+      }
+      // 3) Update <title> version if present
+      try {
+        var t = document.querySelector('title');
+        if (t && /\d+\.\d+\.\d+(?:-\d{8})?/.test(t.textContent)) {
+          t.textContent = t.textContent.replace(/\d+\.\d+\.\d+(?:-\d{8})?/, fullVersion);
+        }
+      } catch(e){}
+    } catch (e) {
+      console.warn("Footer v6 failed:", e);
+    }
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", run);
+  } else {
+    run();
+  }
+})();
+</script>
+
+
+<script>
+/* === Patch 1.7.25 — Auto-fill & Live Baqi for multi-results cards (safe, no observers) === */
+(function(){
+  function todayISO(){
+    var t=new Date(); var y=t.getFullYear();
+    var m=('0'+(t.getMonth()+1)).slice(-2);
+    var d=('0'+t.getDate()).slice(-2);
+    return y+'-'+m+'-'+d;
+  }
+  function fmtK(n){
+    try{ return Number(n).toLocaleString('en-US',{minimumFractionDigits:3,maximumFractionDigits:3}) + ' د.ك'; }
+    catch(e){ return (n+'') + ' د.ك'; }
+  }
+  function paint(bq, diff){
+    if(!bq) return;
+    if (typeof fmtKWD === 'function') { bq.textContent = fmtKWD(diff); }
+    else { bq.textContent = fmtK(diff); }
+    if (bq.classList){ bq.classList.remove('baqi-pos','baqi-neg'); }
+    if (diff>0 && bq.classList){ bq.classList.add('baqi-pos'); }
+    else if (diff<0 && bq.classList){ bq.classList.add('baqi-neg'); }
+  }
+  function wireCards(root){
+    try{
+      var scope = root || document;
+      var buttons = scope.querySelectorAll('button[data-log-area][data-log-price], button[data-log-area]');
+      if(!buttons || !buttons.length) return;
+      var today = todayISO();
+      for(var i=0;i<buttons.length;i++){
+        var btn = buttons[i];
+        var wrap = btn.closest('div'); if(!wrap) continue;
+        var priceAttr = btn.getAttribute('data-log-price');
+        var price = Number(priceAttr)||0;
+        var paid = wrap.querySelector('.paidRow');
+        var dateEl = wrap.querySelector('.dateRow');
+        var bq = wrap.querySelector('.baqiRow');
+
+        if (paid && !paid.__wired25){
+          // 1) auto-fill paid with price
+          if(!paid.value || paid.value==='0' || paid.value==='0.000'){
+            try{ paid.value = price.toFixed(3); }catch(e){ paid.value = price; }
+          }
+          // 2) set today's date if empty
+          if(dateEl && !dateEl.value){ dateEl.value = today; }
+          // 3) compute baqi now and on input
+          var upd = function(){
+            var p = Number(paid.value)||0;
+            var diff = p - price;
+            paint(bq, diff);
+          };
+          upd();
+          paid.addEventListener('input', upd);
+          paid.__wired25 = true;
+        } else {
+          // Even if already wired, refresh once
+          var p2 = Number(paid && paid.value)||0;
+          paint(bq, p2 - price);
+          if(dateEl && !dateEl.value){ dateEl.value = today; }
+        }
+      }
+    }catch(e){ console.warn('wireCards error', e); }
+  }
+
+  // Wrap show(list) to wire after rendering (no change to search logic)
+  try{
+    if(!window.__showOrig && typeof window.show === 'function'){
+      window.__showOrig = window.show;
+      window.show = function(html){
+        var r = window.__showOrig.call(this, html);
+        setTimeout(function(){ var res = document.getElementById('res')||document; wireCards(res); }, 0);
+        return r;
+      };
+    }
+  }catch(e){ console.warn('wrap show failed', e); }
+
+  // Also run on boot and after clicks in results
+  function boot(){ wireCards(document.getElementById('res')||document); }
+  if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', boot); } else { boot(); setTimeout(boot, 120); }
+  document.addEventListener('click', function(e){ var r=document.getElementById('res'); if(r && r.contains(e.target)){ setTimeout(boot, 60); } });
+
+  console.log('Patch 1.7.25 loaded: auto-fill paid/date + live baqi.');
+})();
+</script>
+
+
+
+
+<script>
+/* === Reports PDF — v2.7 (العنوان والنطاق والرؤوس في المنتصف، خط فاصل أسود، التذييل يمين) === */
+(function(){
+  function ensureButtons(){
+    try{
+      var ref=document.getElementById('btnExportDay')||document.getElementById('btnExportAll')||document.querySelector('button.ghost');
+      if(!ref)return;
+      var host=ref.parentElement||ref;
+      if(document.getElementById('btnPdfWeek')||document.getElementById('btnPdfMonth'))return;
+      var bw=document.createElement('button');bw.id='btnPdfWeek';bw.className='ghost';bw.textContent='تقرير أسبوعي (PDF)';bw.style.marginInlineStart='6px';
+      var bm=document.createElement('button');bm.id='btnPdfMonth';bm.className='ghost';bm.textContent='تقرير شهري (PDF)';bm.style.marginInlineStart='6px';
+      host.appendChild(bw);host.appendChild(bm);
+    }catch(e){console.warn('ensureButtons',e);}
+  }
+  function fmtKWD(n){try{return Number(n).toLocaleString('en-US',{minimumFractionDigits:3,maximumFractionDigits:3})+' د.ك';}catch(e){return(n+'')+' د.ك';}}
+  function dmy(iso){if(!iso)return'';var p=String(iso).split('-');if(p.length!==3)return iso;return p[2]+'/'+p[1]+'/'+p[0];}
+  function hm(ts){if(ts==null)return'';var d=new Date(Number(ts));if(isNaN(d.getTime()))return'';var h=d.getHours(),m=d.getMinutes();if(h<10)h='0'+h;if(m<10)m='0'+m;return h+':'+m;}
+  function prettyMethod(k){var map={cash:'نقدا',knet:'كي نت',visa:'فيزا',master:'ماستر كارد',gcc:'الشبكة الخليجية',visa_local:'فيزا محلية',master_local:'ماستر محلي'};return map[k]||k;}
+  function rangeTrips(mode){
+    var list=[],now=new Date(),fromTs,toTs=now.getTime();
+    if(mode==='week'){fromTs=toTs-7*24*60*60*1000;}
+    else if(mode==='month'){var y=now.getFullYear(),m=now.getMonth();fromTs=new Date(y,m,1,0,0,0).getTime();}
+    else{fromTs=0;}
+    var gross=0,fee=0,net=0,count=0,byMethod={};
+    var trips=window.trips||[];
+    for(var i=0;i<trips.length;i++){
+      var t=trips[i];var ts=+t.ts||0;
+      if(ts>=fromTs&&ts<=toTs){
+        list.push(t);
+        var P=(+t.price||0),Paid=(t.paid!=null?(+t.paid||0):null),F=(+t.fee||0);
+        gross+=P;fee+=F;net+=(Paid!=null?Paid:P)-F;count++;
+        var key=prettyMethod(t.method);
+        if(!byMethod[key])byMethod[key]={count:0,gross:0,fee:0,net:0};
+        byMethod[key].count++;byMethod[key].gross+=P;byMethod[key].fee+=F;byMethod[key].net+=(Paid!=null?Paid:P)-F;
+      }
+    }
+    return{list,summary:{gross,fee,net,count},byMethod,fromTs,toTs};
+  }
+  function buildReport(mode,R){
+    var from=new Date(R.fromTs),to=new Date(R.toTs);
+    var range=from.toLocaleDateString('ar-KW',{year:'numeric',month:'long',day:'numeric'})+' — '+
+              to.toLocaleDateString('ar-KW',{year:'numeric',month:'long',day:'numeric'});
+    var title='نظام العمليات اليومية لأجرة مطار الكويت — تقرير '+(mode==='week'?'أسبوعي':'شهري');
+    var bm='',idx=1;
+    for(var k in R.byMethod){if(!R.byMethod.hasOwnProperty(k))continue;var x=R.byMethod[k];
+      bm+='<tr><td class=\"c\">'+(idx++)+'</td><td>'+k+'</td><td class=\"c\">'+x.count+'</td><td>'+fmtKWD(x.gross)+'</td><td>'+fmtKWD(x.fee)+'</td><td>'+fmtKWD(x.net)+'</td></tr>';
+    }
+    var rows='';
+    for(var i=0;i<R.list.length;i++){var r=R.list[i];var price=+r.price||0;var paid=(r.paid!=null?+r.paid||0:null);
+      var baqi=(paid!=null?(paid-price):0);var net=(paid!=null?paid:price)-(+r.fee||0);
+      rows+='<tr><td class=\"c\">'+(i+1)+'</td><td class=\"c\">'+dmy(r.date)+'</td><td class=\"c\">'+hm(r.ts)+'</td><td class=\"r\">'+(r.area||'')+'</td><td class=\"c\">'+prettyMethod(r.method)+'</td><td>'+fmtKWD(price)+'</td><td>'+fmtKWD(baqi)+'</td><td>'+fmtKWD(+r.fee||0)+'</td><td>'+fmtKWD(net)+'</td></tr>';
+    }
+    var css='html,body{direction:rtl}body{font-family:Calibri, \"Noto Kufi Arabic\", system-ui, sans-serif;color:#111;margin:14mm;}'+
+            'h1{text-align:center;font-size:18px;margin:0;font-weight:700;} .muted{text-align:center;font-size:12px;color:#555;margin:4px 0 10px;}'+
+            '.divider{height:2px;background:#000;margin:8px auto 12px;width:90%;}'+
+            '.chips{text-align:center;display:inline-block;margin-bottom:10px;} .chip{border:1px solid #d1d5db;padding:6px 10px;border-radius:10px;background:#f9fafb;font-size:13px;margin:2px;}'+
+            'table{width:100%;border-collapse:collapse;margin-top:6px;text-align:center;} thead th{background:#f3f4f6;border:1px solid #e5e7eb;padding:6px 8px;font-size:12px;}'+
+            'td{border:1px solid #e5e7eb;padding:6px 8px;font-size:12px;white-space:nowrap;vertical-align:top;} td.r{text-align:right;} td.c{text-align:center;}'+
+            '.section{text-align:center;font-size:15px;margin:12px 0 6px;font-weight:600;}'+
+            '.footer{position:fixed;right:10mm;bottom:10mm;font-size:11px;color:#444;text-align:right;width:fit-content;}@page{size:A4;margin:14mm;}';
+    var html='<!DOCTYPE html><html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\"><title> </title><style>'+css+'</style></head><body>'+
+      '<h1>'+title+'</h1><div class=\"muted\">النطاق: '+range+'</div><div class=\"divider\"></div>'+
+      '<div class=\"chips\">'+
+        '<div class=\"chip\">عدد الرحلات: <b>'+R.summary.count+'</b></div>'+
+        '<div class=\"chip\">إجمالي: <b>'+fmtKWD(R.summary.gross)+'</b></div>'+
+        '<div class=\"chip\">عمولة: <b>'+fmtKWD(R.summary.fee)+'</b></div>'+
+        '<div class=\"chip\">صافي: <b>'+fmtKWD(R.summary.net)+'</b></div>'+
+      '</div>'+
+      '<div class=\"section\">تفصيل حسب طريقة الدفع</div>'+
+      '<table><thead><tr><th>تسلسل</th><th>طريقة الدفع</th><th>رحلات</th><th>إجمالي</th><th>عمولة</th><th>صافي</th></tr></thead><tbody>'+bm+'</tbody></table>'+
+      '<div class=\"section\">الرحلات</div>'+
+      '<table><thead><tr><th>تسلسل</th><th>التاريخ</th><th>الوقت</th><th>المنطقة</th><th>طريقة الدفع</th><th>السعر</th><th>الباقي</th><th>عمولة</th><th>إجمالي</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+      '<div class=\"footer\">تم إنشاء التقرير بواسطة نظام العمليات اليومية لأجرة مطار الكويت – الإصدار 1.7.26</div>'+
+      '<script>window.addEventListener(\"load\",function(){try{document.title=\" \";}catch(e){}setTimeout(function(){window.print();},300);});<\/script>'+
+      '</body></html>';
+    return html;
+  }
+  function openReport(mode){
+    try{var R=rangeTrips(mode);var w=window.open('', '_blank');if(!w){alert('الرجاء السماح بفتح النافذة المنبثقة.');return;}
+      w.document.open();w.document.write(buildReport(mode,R));w.document.close();
+    }catch(e){alert('تعذر إنشاء التقرير: '+e);}}
+  document.addEventListener('click',function(e){var t=e.target;if(!t)return;
+    if(t.id==='btnPdfWeek')openReport('week');if(t.id==='btnPdfMonth')openReport('month');});
+  function boot(){ensureButtons();}
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',boot);}else{boot();}
+})();
+</script>
+
+
+
+
+
+
+<style>
+/* Export buttons — light gray */
+.export{background:#e5e7eb !important;color:#111 !important;border:1px solid #d1d5db !important}
+.export:hover{background:#e2e8f0 !important}
+</style>
+<script>
+/* === Safe Patch: Export styling + CSV header reorder (no core changes) === */
+(function(){
+  function addExportStyle(){
+    try{
+      var btns = Array.prototype.slice.call(document.querySelectorAll('button'));
+      btns.forEach(function(b){
+        var t = (b.textContent||'').trim();
+        if (t === 'تصدير سجل اليوم' || t === 'تصدير كل السجل'){
+          b.classList.add('export');
+        }
+      });
+    }catch(e){ console.warn('style export buttons failed', e); }
+  }
+
+  // Override CSV export function with the requested 10-column order
+  function overrideCSV(){
+    try{
+      window.exportTripsCSV = function(list, name){
+        var lines=['تسلسل,التاريخ,الوقت,المنطقة,طريقة الدفع,السعر,الباقي,عمولة (%),قيمة العمولة,إجمالي'];
+        function dmy(iso){ if(!iso) return ''; var p=String(iso).split('-'); if(p.length!==3) return iso; return p[2]+'/'+p[1]+'/'+p[0]; }
+        function hm(ts){ if(ts==null) return ''; var d=new Date(Number(ts)); if(isNaN(d.getTime())) return ''; var h=d.getHours(), m=d.getMinutes(); if(h<10) h='0'+h; if(m<10) m='0'+m; return h+':'+m; }
+        function pm(k){ try{ return (typeof prettyMethod==='function')? prettyMethod(k) : (k||''); }catch(e){ return k||''; }
+        for (var i=0;i<(list||[]).length;i++){
+          var r = list[i] || {};
+          var price = Number(r.price)||0;
+          var paid  = (r.paid!=null? Number(r.paid)||0 : null);
+          var baqi  = (paid!=null ? (paid - price) : 0);
+          var feeP  = (r.feeP!=null? Number(r.feeP) : (price? ((Number(r.fee)||0)/price*100): 0));
+          var fee   = Number(r.fee)||0;
+          var net   = (paid!=null ? paid : price) - fee;
+          lines.push([
+            (i+1),
+            dmy(r.date||''),
+            hm(r.ts),
+            '"'+ String(r.area||'').replace(/"/g,'""') +'"',
+            pm(r.method),
+            price,
+            baqi,
+            (Math.round(feeP*1000)/1000),  // عمولة % (حتى 3 منازل)
+            fee,
+            net
+          ].join(','));
+        }
+        var BOM = '\uFEFF';
+        var blob = new Blob([BOM + lines.join('\n')], {type:'text/csv;charset=utf-8;'});
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a'); a.href=url; a.download=name||'export.csv'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+      };
+      console.log('CSV exporter overridden with 10-column order.');
+    }catch(e){ console.warn('override CSV failed', e); }
+  }
+
+  // Optional: add serial numbering to PDF breakdown post-generation (non-invasive)
+  function hookReportWindows(){
+    try{
+      var _open = window.open;
+      window.open = function(url, name, specs){
+        var w = _open.call(window, url, name, specs);
+        try{
+          var timer = setInterval(function(){
+            try{
+              if(!w || w.closed) { clearInterval(timer); return; }
+              var h = w.document && w.document.querySelector('h2');
+              // find "تفصيل حسب طريقة الدفع" table
+              var heads = w.document && w.document.querySelectorAll('h2');
+              var headerNode = null;
+              if (heads){
+                for (var i=0;i<heads.length;i++){
+                  if ((heads[i].textContent||'').indexOf('تفصيل حسب طريقة الدفع') !== -1){ headerNode = heads[i]; break; }
+                }
+              }
+              if(headerNode){
+                var tbl = headerNode.nextElementSibling;
+                if (tbl && tbl.tagName==='TABLE'){
+                  var thead = tbl.querySelector('thead tr');
+                  if (thead && !thead.__serialAdded){
+                    // prepend "تسلسل" header if not exists
+                    var th = w.document.createElement('th'); th.textContent='تسلسل';
+                    thead.insertBefore(th, thead.firstChild);
+                    var rows = tbl.querySelectorAll('tbody tr');
+                    for (var j=0;j<rows.length;j++){
+                      var td = w.document.createElement('td'); td.className='center'; td.textContent = (j+1);
+                      rows[j].insertBefore(td, rows[j].firstChild);
+                    }
+                    thead.__serialAdded = true;
+                    clearInterval(timer);
+                  }
+                }
+              }
+            }catch(e){ /* wait again */ }
+          }, 120);
+        }catch(e){ /* ignore */ }
+        return w;
+      };
+      console.log('Report window hook enabled (serial for breakdown).');
+    }catch(e){ console.warn('hookReportWindows failed', e); }
+  }
+
+  function boot(){
+    addExportStyle();
+    overrideCSV();
+    hookReportWindows();
+  }
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded', boot); } else { boot(); }
+})();
+</script>
+</body></html>
